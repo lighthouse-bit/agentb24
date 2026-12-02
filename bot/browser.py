@@ -675,6 +675,27 @@ def ad_status(driver) -> dict:
             "blocked": [str(h) for h in (data.get("failed") or [])][:8]}
 
 
+def transfer_bytes(driver) -> int:
+    """Bytes the browser actually pulled for the current page.
+
+    Pay-per-GB proxy plans bill on this number, so a session has to report what
+    it cost. ``encodedBodySize`` is the compressed wire size, which is what the
+    proxy carries; transferSize is 0 for cache hits, hence the max().
+    """
+    try:
+        total = driver.execute_script(
+            "const e=performance.getEntriesByType('resource')||[];"
+            "const nav=performance.getEntriesByType('navigation')||[];"
+            "return e.concat(nav).reduce((n,r)=>n+Math.max(r.transferSize||0,"
+            "r.encodedBodySize||0),0);")
+    except (WebDriverException, JavascriptException, TypeError):
+        return 0
+    try:
+        return max(0, int(total or 0))
+    except (TypeError, ValueError):
+        return 0
+
+
 def click_smartlink(driver, smartlink_url: str, pacer: Pacer, max_redirects: int | None = None) -> dict:
     """Fire a real click on the SmartLink, then follow redirects to final landing."""
     max_redirects = max_redirects or int(getattr(config, "SMARTLINK_MAX_REDIRECTS", 4))

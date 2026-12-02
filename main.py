@@ -249,7 +249,8 @@ class Pipeline:
         log(f"#{index:<4} {outcome.session_id} {record['ip_address']:<22} "
             f"{record['tool_used']:<26} {record['final_action']:<15} "
             f"dwell={record['dwell_seconds']}s dur={record['duration_seconds']}s "
-            f"p={record['click_probability']} {outcome.fingerprint.short() if outcome.fingerprint else ''}"
+            f"p={record['click_probability']} {outcome.fingerprint.short() if outcome.fingerprint else ''} "
+            f"mb={round(record.get('bytes_transferred', 0) / 1048576, 2)}"
             + (f" !{outcome.status}" if outcome.status != "completed" else "")
             + (f" !ads:{','.join(outcome.ads_blocked[:2])}"
                if outcome.ads_blocked and not outcome.ads_served else ""))

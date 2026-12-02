@@ -187,7 +187,11 @@ PROXY_HEALTHCHECK_TIMEOUT = float(os.getenv("PROXY_HEALTHCHECK_TIMEOUT", "8"))
 PROXY_MAX_FAILURES = int(os.getenv("PROXY_MAX_FAILURES", "3"))
 PROXY_QUARANTINE_SECONDS = int(os.getenv("PROXY_QUARANTINE_SECONDS", "900"))
 PROXY_RECHECK_SECONDS = int(os.getenv("PROXY_RECHECK_SECONDS", "600"))
-PROXY_ROTATION = os.getenv("PROXY_ROTATION", "per_session").strip().lower()  # per_session | per_worker
+# per_session rotates per session, per_worker pins one exit per thread, and
+# sticky clones the gateway per session with a unique username suffix, which is
+# how pay-per-GB providers hand out a stable IP for the life of one session.
+PROXY_ROTATION = os.getenv("PROXY_ROTATION", "sticky").strip().lower()  # sticky | per_session | per_worker
+PROXY_STICKY_TEMPLATE = os.getenv("PROXY_STICKY_TEMPLATE", "{user}-{suffix}")
 # When no proxies.txt exists, sessions run direct (still fingerprint-rotated).
 ALLOW_DIRECT_FALLBACK = os.getenv("ALLOW_DIRECT_FALLBACK", "true").strip().lower() != "false"
 

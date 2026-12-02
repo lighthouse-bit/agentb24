@@ -3,3 +3,8 @@
 # Copy this file to proxies.txt. No proxies.txt = direct egress (still fingerprint-rotated).
 # http://user:pass@102.89.34.12:8080
 # socks5://user:pass@196.15.20.4:1080
+
+# Pay-per-GB residential (PROXY_ROTATION=sticky, the default): paste ONE gateway
+# line. The pipeline appends a unique suffix to the username per session, so the
+# provider gives each session its own sticky exit IP.
+# http://your_username:YOUR_PASSWORD@gw.residential-provider.com:7000

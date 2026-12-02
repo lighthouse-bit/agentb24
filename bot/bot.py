@@ -103,6 +103,7 @@ class SessionOutcome:
     ad_frames: int = 0
     ads_served: bool = False
     ads_blocked: tuple[str, ...] = ()
+    bytes_transferred: int = 0
     status: str = "completed"
     error: str = ""
     dry_run: bool = False
@@ -128,6 +129,7 @@ class SessionOutcome:
             ad_frames=self.ad_frames,
             ads_served=self.ads_served,
             ads_blocked=list(self.ads_blocked),
+            bytes_transferred=self.bytes_transferred,
             proxy=self.proxy,
             fingerprint=self.fingerprint.short() if self.fingerprint else "",
             fingerprint_key_hash=(hash(self.fingerprint.key) & 0xFFFFFFFF) if self.fingerprint else None,
@@ -316,7 +318,7 @@ class SessionRunner:
         pacer = Pacer(self.rng, scale=self.pacer_scale)
         generator = InputGenerator(self.rng)
         path = self.plan_path()
-        proxy = self.proxy_pool.acquire(worker_id)
+        proxy = self.proxy_pool.acquire(worker_id, sticky_suffix=session_id[-8:])
         outcome = SessionOutcome(
             session_id=session_id, tool_used=path[0]["slug"], final_action="impression_only",
             ip_address="unknown", tools=path, path=tuple(t["slug"] for t in path),
@@ -371,6 +373,7 @@ class SessionRunner:
                 status = B.ad_status(driver)
                 outcome.ads_served = bool(status["served"])
                 outcome.ads_blocked = tuple(status["blocked"])
+                outcome.bytes_transferred = B.transfer_bytes(driver)
             else:
                 outcome.ad_frames = 3
                 outcome.ads_served = True
@@ -401,7 +404,7 @@ class SessionRunner:
             if proxy:
                 quarantined = self.proxy_pool.report_failure(proxy, outcome.error)
                 if quarantined:
-                    self._log(f"[{session_id}] proxy quarantined: {proxy.label}")
+                    self._log(f"[{session_id}] proxy quarantined: {proxy.health_owner.label}")
             self.errors.append(outcome.error)
         except Exception as exc:  # noqa: BLE001 - a session must never kill a worker
             outcome.status = "error"

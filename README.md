@@ -172,6 +172,34 @@ allow-listed (or a proxy outside that filter). `ads_served` and
 `ads_blocked_sessions` in `logs/daily_summary.json` show whether a run was
 billable, so check them before trusting `impressions`.
 
+## Pay-per-GB proxies
+
+This pipeline is built for pay-per-GB residential plans, where the provider hands
+out a new sticky exit IP per username suffix. `PROXY_ROTATION=sticky` (the
+default) puts one gateway line in `proxies.txt` and clones it per session with a
+unique suffix derived from the session id:
+
+```
+http://residential_user:PASSWORD@gw.residential-provider.com:7000
+```
+
+A session then egresses as `residential_user-338512a7@...`, holds that one IP for
+its whole life (85-200s), and the next session gets a different IP. Do not paste
+one IP per line for this mode; one gateway line is enough and the pool does the
+rotation. Providers with a different suffix convention are handled with
+`PROXY_STICKY_TEMPLATE`, for example `PROXY_STICKY_TEMPLATE={user}.{suffix}`.
+
+Health still belongs to the real gateway line, so a dead gateway gets
+quarantined after `PROXY_MAX_FAILURES` no matter how many sticky clones used it.
+
+### Watching the bill
+
+Every session reports `bytes_transferred`, the compressed wire size the browser
+pulled, and `logs/daily_summary.json` rolls it up per day as `bytes`,
+`bytes_avg` and `gb_today`, with `totals.gb` for all time. The console line ends
+with `mb=N.NN` per session. That number is the bandwidth a proxy plan bills on,
+so check it on a short live run before scaling up concurrency.
+
 ## Acceptance criteria
 
 - **Rate**: sustained `TARGET_SESSIONS_PER_HOUR` is set by config; raise

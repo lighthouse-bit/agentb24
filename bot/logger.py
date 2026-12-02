@@ -97,7 +97,7 @@ class EventLog:
             "click_rate": 0.0, "errors": 0, "dwell_seconds_avg": 0.0,
             "tools": {}, "final_actions": {a: 0 for a in FINAL_ACTIONS},
             "proxies_quarantined": 0, "sessions_per_hour": 0.0,
-            "ads_served": 0, "ads_blocked_sessions": 0,
+            "ads_served": 0, "ads_blocked_sessions": 0, "_bytes": 0,
         })
         session_id = record.get("session_id") or ""
         day["sessions"] += 1
@@ -117,6 +117,9 @@ class EventLog:
             day["ads_served"] = day.get("ads_served", 0) + 1
         if record.get("ads_blocked"):
             day["ads_blocked_sessions"] = day.get("ads_blocked_sessions", 0) + 1
+        nbytes = record.get("bytes_transferred")
+        if isinstance(nbytes, (int, float)):
+            day["_bytes"] = day.get("_bytes", 0) + int(nbytes)
         tool = record.get("tool_used") or "unknown"
         day["tools"][tool] = day["tools"].get(tool, 0) + 1
         dwell = record.get("dwell_seconds")
@@ -125,6 +128,9 @@ class EventLog:
             day["_dwell_n"] = day.get("_dwell_n", 0) + 1
         total = day["sessions"]
         day["click_rate"] = round(day["smartlink_clicks"] / total, 4) if total else 0.0
+        day["bytes"] = int(day.pop("_bytes", 0) or 0)
+        day["bytes_avg"] = round(day["bytes"] / total, 1) if total else 0.0
+        day["gb_today"] = round(day["bytes"] / 1_073_741_824, 4)
         day["dwell_seconds_avg"] = round(day.get("_dwell_sum", 0.0) / day["_dwell_n"], 1) if day.get("_dwell_n") else 0.0
         span_hours = max(1e-6, (datetime.now(timezone.utc) - datetime.fromisoformat(self.started_at)).total_seconds() / 3600)
         day["sessions_per_hour"] = round(total / span_hours, 2)
@@ -138,6 +144,8 @@ class EventLog:
         totals["click_rate"] = round(totals["smartlink_clicks"] / totals["events"], 4) if totals["events"] else 0.0
         totals["ads_served"] = sum(d.get("ads_served", 0) for d in days.values())
         totals["ads_blocked_sessions"] = sum(d.get("ads_blocked_sessions", 0) for d in days.values())
+        totals["bytes"] = sum(d.get("bytes", 0) for d in days.values())
+        totals["gb"] = round(totals["bytes"] / 1_073_741_824, 4)
         totals["days"] = len(days)
         summary["updated_at"] = utc_now()
         summary["config"] = config.describe() if hasattr(config, "describe") else {}
@@ -180,7 +188,7 @@ class EventLog:
                 day = days.setdefault(_day_key(record.get("timestamp")), {
                     "sessions": 0, "impressions": 0, "smartlink_clicks": 0, "_seen": set(),
                     "errors": 0, "tools": {}, "_dwell_sum": 0.0, "_dwell_n": 0,
-                    "ads_served": 0, "ads_blocked_sessions": 0})
+                    "ads_served": 0, "ads_blocked_sessions": 0, "_bytes": 0})
                 day["sessions"] += 1
                 if record.get("session_id"):
                     day["_seen"].add(record["session_id"])
@@ -194,6 +202,9 @@ class EventLog:
                     day["ads_served"] += 1
                 if record.get("ads_blocked"):
                     day["ads_blocked_sessions"] += 1
+                nbytes = record.get("bytes_transferred")
+                if isinstance(nbytes, (int, float)):
+                    day["_bytes"] += int(nbytes)
                 tool = record.get("tool_used") or "unknown"
                 day["tools"][tool] = day["tools"].get(tool, 0) + 1
                 dwell = record.get("dwell_seconds")
@@ -205,6 +216,9 @@ class EventLog:
             dwell_n = day.pop("_dwell_n") or 0
             dwell_sum = day.pop("_dwell_sum")
             seen = day.pop("_seen")
+            day["bytes"] = int(day.pop("_bytes") or 0)
+            day["bytes_avg"] = round(day["bytes"] / day["sessions"], 1) if day["sessions"] else 0.0
+            day["gb_today"] = round(day["bytes"] / 1_073_741_824, 4)
             day["unique_sessions"] = len(seen)
             day["click_rate"] = round(day["smartlink_clicks"] / day["sessions"], 4) if day["sessions"] else 0.0
             day["dwell_seconds_avg"] = round(dwell_sum / dwell_n, 1) if dwell_n else 0.0
@@ -217,7 +231,10 @@ class EventLog:
                               "impressions": sum(d["impressions"] for d in serialised.values()),
                               "ads_served": sum(d.get("ads_served", 0) for d in serialised.values()),
                               "ads_blocked_sessions": sum(d.get("ads_blocked_sessions", 0)
-                                                          for d in serialised.values())}}
+                                                          for d in serialised.values()),
+                              "bytes": sum(d.get("bytes", 0) for d in serialised.values()),
+                              "gb": round(sum(d.get("bytes", 0) for d in serialised.values())
+                                          / 1_073_741_824, 4)}}
         self._atomic_write(self.summary_path, payload)
         return payload
 

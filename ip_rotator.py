@@ -19,7 +19,9 @@ from __future__ import annotations
 
 import hashlib
 import random
+import copy
 import re
+import secrets
 import threading
 import time
 from dataclasses import dataclass, field
@@ -49,6 +51,8 @@ class Proxy:
     port: int | None
     username: str | None = None
     password: str | None = None
+    username_suffix: str = ""
+    gateway: "Proxy | None" = field(default=None, repr=False, compare=False)
     failures: int = 0
     successes: int = 0
     quarantined_until: float = 0.0
@@ -58,15 +62,38 @@ class Proxy:
     _lock: threading.Lock = field(default_factory=threading.Lock, repr=False, compare=False)
 
     @property
+    def health_owner(self) -> "Proxy":
+        """Proxy whose counters should carry this connection's health.
+
+        A sticky clone has its own throwaway username, so failures recorded on
+        it would never quarantine a dead gateway. Health always belongs to the
+        real pool member.
+        """
+        return self.gateway or self
+
+    @property
+    def effective_username(self) -> str | None:
+        """Username plus the sticky-session suffix, if one is attached."""
+        if self.username and self.username_suffix:
+            template = _cfg("PROXY_STICKY_TEMPLATE", "{user}-{suffix}")
+            try:
+                return template.format(user=self.username, suffix=self.username_suffix)
+            except (KeyError, IndexError, ValueError):
+                return f"{self.username}-{self.username_suffix}"
+        return self.username
+
+    @property
     def url(self) -> str:
-        auth = f"{self.username}:{self.password}@" if self.username else ""
+        user = self.effective_username
+        auth = f"{user}:{self.password}@" if user else ""
         port = f":{self.port}" if self.port else ""
         return f"{self.scheme}://{auth}{self.host}{port}"
 
     @property
     def label(self) -> str:
         """Log-safe identity: never leaks the password."""
-        auth = f"{self.username}@" if self.username else ""
+        user = self.effective_username
+        auth = f"{user}@" if user else ""
         port = f":{self.port}" if self.port else ""
         return f"{self.scheme}://{auth}{self.host}{port}"
 
@@ -161,8 +188,14 @@ class ProxyPool:
         with self._lock:
             return [p for p in self.proxies if not p.is_quarantined(now)]
 
-    def acquire(self, worker_id: str | None = None) -> Proxy | None:
-        """Return the next proxy to use, or ``None`` for a direct connection."""
+    def acquire(self, worker_id: str | None = None,
+                sticky_suffix: str = "") -> Proxy | None:
+        """Return the next proxy to use, or ``None`` for a direct connection.
+
+        ``sticky_suffix`` is appended to the username by providers that mint a
+        fresh sticky session per suffix, which is what pay-per-GB plans need:
+        one suffix for the whole life of a session so the exit IP never moves.
+        """
         with self._lock:
             if not self.proxies:
                 self.stats["direct"] += 1
@@ -173,35 +206,45 @@ class ProxyPool:
                 if pinned and not pinned.is_quarantined():
                     return pinned
 
+            sticky = bool(sticky_suffix) or self.rotation == "sticky"
+
             candidates = self.healthy()
             if not candidates:
                 self.stats["direct"] += 1
                 return None if self.allow_direct else None
 
             if len(candidates) == 1:
-                chosen = candidates[0]
+                chosen = base = candidates[0]
             else:
-                chosen = self.rng.choice(candidates)
+                chosen = base = self.rng.choice(candidates)
                 for _ in range(len(candidates)):  # round-robin bias, avoid immediate reuse
                     self._cursor = (self._cursor + 1) % max(1, len(self.proxies))
                     candidate = self.proxies[self._cursor]
                     if candidate is not chosen and not candidate.is_quarantined():
-                        chosen = candidate
+                        chosen = base = candidate
                         break
             if self.rotation == "per_worker" and worker_id:
                 self._assigned[worker_id] = chosen
             self.stats["acquires"] += 1
+            if sticky and chosen.username:
+                chosen = copy.copy(chosen)
+                chosen.gateway = base
+                chosen.username_suffix = sticky_suffix or secrets.token_hex(4)
+                chosen.failures = 0
+                chosen.quarantined_until = 0.0
+                chosen._lock = threading.Lock()
             return chosen
 
     def report_success(self, proxy: Proxy | None) -> None:
         if not proxy:
             return
+        owner = proxy.health_owner
         with self._lock:
-            with proxy._lock:
-                proxy.successes += 1
-                proxy.failures = 0
-                proxy.last_error = ""
-                proxy.quarantined_until = 0.0
+            with owner._lock:
+                owner.successes += 1
+                owner.failures = 0
+                owner.last_error = ""
+                owner.quarantined_until = 0.0
             self.stats["successes"] += 1
 
     def report_failure(self, proxy: Proxy | None, reason: str = "",
@@ -210,21 +253,22 @@ class ProxyPool:
         if not proxy:
             return False
         quarantined = False
+        owner = proxy.health_owner
         with self._lock:
-            with proxy._lock:
-                proxy.failures += 1
-                proxy.last_error = (reason or "error")[:200]
+            with owner._lock:
+                owner.failures += 1
+                owner.last_error = (reason or "error")[:200]
                 if latency_ms is not None:
-                    proxy.last_latency_ms = latency_ms
-                if proxy.failures >= self.max_failures:
-                    proxy.quarantined_until = time.time() + self.quarantine_seconds
-                    proxy.failures = 0
+                    owner.last_latency_ms = latency_ms
+                if owner.failures >= self.max_failures:
+                    owner.quarantined_until = time.time() + self.quarantine_seconds
+                    owner.failures = 0
                     quarantined = True
                     self.stats["quarantined"] += 1
             self.stats["failures"] += 1
-            if quarantined and self.rotation == "per_worker":
+            if quarantined:
                 for wid, pinned in list(self._assigned.items()):
-                    if pinned is proxy:
+                    if pinned is proxy or pinned is owner:
                         self._assigned.pop(wid, None)
         return quarantined
 
