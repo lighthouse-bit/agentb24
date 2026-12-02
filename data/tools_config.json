@@ -1,0 +1,1525 @@
+{
+  "generated_from": "sitemap.xml + tools/*.html",
+  "tools": [
+    {
+      "slug": "api-tester",
+      "path": "tools/api-tester.html",
+      "title": "Browser API Tester | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "attendance-analyzer",
+      "path": "tools/attendance-analyzer.html",
+      "title": "Student Attendance Analyzer | AgentB24",
+      "kind": "js_education",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "audio-metadata-editor",
+      "path": "tools/audio-metadata-editor.html",
+      "title": "Free Audio Metadata Editor Online | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "audio-trimmer",
+      "path": "tools/audio-trimmer.html",
+      "title": "Trim Audio Online Free \u2014 Waveform Audio Cutter | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "barcode-generator-scanner",
+      "path": "tools/barcode-generator-scanner.html",
+      "title": "Free Barcode Generator and Scanner | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "base64-encoder",
+      "path": "tools/base64-encoder.html",
+      "title": "Free Base64 Encoder & Decoder Online \u2014 Encode & Decode Instantly | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "binary-hex-converter",
+      "path": "tools/binary-hex-converter.html",
+      "title": "Free Binary Hex Decimal Converter Online | AgentB24",
+      "kind": "fields",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "bpm-detector",
+      "path": "tools/bpm-detector.html",
+      "title": "Free BPM Detector | AgentB24",
+      "kind": "js_media",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "calculators",
+      "path": "tools/calculators.html",
+      "title": "Free Online Calculators \u2014 Percentage Calculator & More | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "case-converter",
+      "path": "tools/case-converter.html",
+      "title": "Free Case Converter Online \u2014 UPPER, lower, Title, Sentence Case | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "certificate-generator",
+      "path": "tools/certificate-generator.html",
+      "title": "Professional Certificate Generator Online | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "citation-generator",
+      "path": "tools/citation-generator.html",
+      "title": "Professional Citation Generator | APA, MLA & More | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "color-picker",
+      "path": "tools/color-picker.html",
+      "title": "Free Color Picker Online \u2014 HEX, RGB, HSL Converter | AgentB24",
+      "kind": "slider",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "converters",
+      "path": "tools/converters.html",
+      "title": "Free Online Converter Tools \u2014 Unit, Currency, Time Zone & More | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "cron-builder",
+      "path": "tools/cron-builder.html",
+      "title": "Cron Expression Builder | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "csv-to-json",
+      "path": "tools/csv-to-json.html",
+      "title": "Free CSV to JSON Converter Online \u2014 Convert CSV \u2194 JSON Instantly | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "currency-converter",
+      "path": "tools/currency-converter.html",
+      "title": "Free Currency Converter Online \u2014 Live Exchange Rates | AgentB24",
+      "kind": "numbers",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "date-calculator",
+      "path": "tools/date-calculator.html",
+      "title": "Date, Age and Working Days Calculator | AgentB24",
+      "kind": "numbers",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "developer-tools",
+      "path": "tools/developer-tools.html",
+      "title": "Free Developer Tools Online \u2014 JSON Formatter, Password Generator & More | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "docs-to-pdf",
+      "path": "tools/docs-to-pdf.html",
+      "title": "Free Docs to PDF Converter Online \u2014 Convert DOCX, TXT, Markdown & HTML to PDF | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "document-scanner",
+      "path": "tools/document-scanner.html",
+      "title": "Free Document Scanner Online - Scan to PDF, JPG, PNG, TXT | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "education-tools",
+      "path": "tools/education-tools.html",
+      "title": "Free Education Tools for Teachers and Students | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "email-generator",
+      "path": "tools/email-generator.html",
+      "title": "Free Professional Email Generator \u2014 Write Perfect Emails Instantly | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "email-tools",
+      "path": "tools/email-tools.html",
+      "title": "Free Email Tools Online \u2014 Temp Mail & Email Generator | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "exif-metadata-remover",
+      "path": "tools/exif-metadata-remover.html",
+      "title": "EXIF Metadata Viewer and Remover | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "file-encryptor",
+      "path": "tools/file-encryptor.html",
+      "title": "Free File Encryptor & Decryptor Online | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "flashcard-maker",
+      "path": "tools/flashcard-maker.html",
+      "title": "Premium Flashcard Maker & Study Tool | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "frame-rate-converter-guide",
+      "path": "tools/frame-rate-converter-guide.html",
+      "title": "Frame-rate Conversion Guide | AgentB24",
+      "kind": "js_media",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "grade-calculator",
+      "path": "tools/grade-calculator.html",
+      "title": "Weighted Grade Calculator | AgentB24",
+      "kind": "js_education",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "image-background-remover",
+      "path": "tools/image-background-remover.html",
+      "title": "Professional Image Background Remover | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "image-compressor",
+      "path": "tools/image-compressor.html",
+      "title": "Free Image Compressor Online \u2014 Compress Images Without Losing Quality | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "image-cropper",
+      "path": "tools/image-cropper.html",
+      "title": "Free Image Cropper Online | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "image-format-converter",
+      "path": "tools/image-format-converter.html",
+      "title": "Free Image Format Converter \u2013 JPG, PNG, WebP | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "image-resizer",
+      "path": "tools/image-resizer.html",
+      "title": "Free Image Resizer Online \u2014 Resize Images Instantly | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "image-to-base64",
+      "path": "tools/image-to-base64.html",
+      "title": "Free Image to Base64 Converter Online \u2014 Encode Images Instantly | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "image-to-pdf",
+      "path": "tools/image-to-pdf.html",
+      "title": "Convert Images to PDF Online Free \u2014 JPG, PNG & WebP | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "image-tools",
+      "path": "tools/image-tools.html",
+      "title": "Free Image Tools Online \u2014 Image Compressor, Resizer & More | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "image-upscaler",
+      "path": "tools/image-upscaler.html",
+      "title": "Professional Image Upscaler & Enhancer | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "invoice-generator",
+      "path": "tools/invoice-generator.html",
+      "title": "Free Invoice and Receipt Generator | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "json-formatter",
+      "path": "tools/json-formatter.html",
+      "title": "Free JSON Formatter & Validator Online \u2014 Beautify & Minify JSON | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "jwt-decoder",
+      "path": "tools/jwt-decoder.html",
+      "title": "JWT Decoder Online | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "lesson-planner",
+      "path": "tools/lesson-planner.html",
+      "title": "Professional Lesson Planner for Teachers | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "lorem-ipsum-generator",
+      "path": "tools/lorem-ipsum-generator.html",
+      "title": "Free Lorem Ipsum Generator \u2014 Placeholder Text Generator Online | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "lut-organizer",
+      "path": "tools/lut-organizer.html",
+      "title": "LUT File Organizer | AgentB24",
+      "kind": "js_media",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "markdown-preview",
+      "path": "tools/markdown-preview.html",
+      "title": "Live Markdown Preview | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "media-tools",
+      "path": "tools/media-tools.html",
+      "title": "Free Audio and Video Tools Online | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "number-to-words",
+      "path": "tools/number-to-words.html",
+      "title": "Free Number to Words Converter \u2014 Convert Numbers to English Words | AgentB24",
+      "kind": "numbers",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "passport-photo-maker",
+      "path": "tools/passport-photo-maker.html",
+      "title": "Free Passport and ID Photo Maker | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "password-generator",
+      "path": "tools/password-generator.html",
+      "title": "Free Password Generator Online \u2014 Strong & Secure Passwords | AgentB24",
+      "kind": "slider",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "pdf-compressor",
+      "path": "tools/pdf-compressor.html",
+      "title": "Compress PDF Online Free \u2014 Reduce PDF File Size | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-editor",
+      "path": "tools/pdf-editor.html",
+      "title": "Professional PDF Editor Online \u2014 Edit, Add Text & Sign | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-merger",
+      "path": "tools/pdf-merger.html",
+      "title": "Merge PDF Files Online Free \u2014 Private PDF Merger | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-page-counter",
+      "path": "tools/pdf-page-counter.html",
+      "title": "Free PDF Page Counter Online \u2014 Count PDF Pages Instantly | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-protector-unlocker",
+      "path": "tools/pdf-protector-unlocker.html",
+      "title": "Protect or Unlock PDF Online \u2014 Private Password Tool | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-rotate",
+      "path": "tools/pdf-rotate.html",
+      "title": "Free PDF Rotate Tool Online \u2014 Rotate PDF Pages 90\u00b0, 180\u00b0, 270\u00b0 | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-splitter",
+      "path": "tools/pdf-splitter.html",
+      "title": "Split PDF Online Free \u2014 Extract PDF Pages Privately | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-to-image",
+      "path": "tools/pdf-to-image.html",
+      "title": "Convert PDF to PNG or JPG Online Free | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-to-text",
+      "path": "tools/pdf-to-text.html",
+      "title": "Free PDF to Text Converter Online \u2014 Extract Text from PDF Instantly | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "pdf-tools",
+      "path": "tools/pdf-tools.html",
+      "title": "Free PDF Tools Online \u2014 Merge, Split, Edit, Compress PDFs | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "pdf-watermark",
+      "path": "tools/pdf-watermark.html",
+      "title": "Free PDF Watermark Tool Online \u2014 Add Text Watermark to PDF | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": false,
+        "file": true
+      }
+    },
+    {
+      "slug": "percentage-calculator",
+      "path": "tools/percentage-calculator.html",
+      "title": "Free Percentage Calculator Online \u2014 Calculate % Instantly | AgentB24",
+      "kind": "numbers",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "qr-code-generator",
+      "path": "tools/qr-code-generator.html",
+      "title": "Free QR Code Generator for WiFi, URLs and More | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": true,
+        "range": true,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "quiz-randomizer",
+      "path": "tools/quiz-randomizer.html",
+      "title": "Quiz Question Randomizer | AgentB24",
+      "kind": "js_education",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "regex-tester",
+      "path": "tools/regex-tester.html",
+      "title": "JavaScript Regex Tester | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "resume-builder",
+      "path": "tools/resume-builder.html",
+      "title": "Premium Resume / CV Builder Online | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "roman-numeral-converter",
+      "path": "tools/roman-numeral-converter.html",
+      "title": "Free Roman Numeral Converter Online \u2014 Number \u2194 Roman Numerals | AgentB24",
+      "kind": "numbers",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "rubric-generator",
+      "path": "tools/rubric-generator.html",
+      "title": "Free Rubric Generator for Teachers | AgentB24",
+      "kind": "js_education",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "safe-area-calculator",
+      "path": "tools/safe-area-calculator.html",
+      "title": "Video Safe Area Calculator | AgentB24",
+      "kind": "js_media",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "seating-planner",
+      "path": "tools/seating-planner.html",
+      "title": "Classroom Seating Planner | AgentB24",
+      "kind": "js_education",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "signature-generator",
+      "path": "tools/signature-generator.html",
+      "title": "Premium Online Signature Maker | AgentB24",
+      "kind": "slider",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "silence-remover",
+      "path": "tools/silence-remover.html",
+      "title": "Remove Silence from Audio Online Free | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "sql-formatter",
+      "path": "tools/sql-formatter.html",
+      "title": "Free SQL Formatter and Minifier | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "subtitle-formatter",
+      "path": "tools/subtitle-formatter.html",
+      "title": "SRT and WebVTT Subtitle Formatter | AgentB24",
+      "kind": "js_media",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "temp-mail",
+      "path": "tools/temp-mail.html",
+      "title": "Free Temporary Email and Disposable Inbox | AgentB24",
+      "kind": "fields",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "text-tools",
+      "path": "tools/text-tools.html",
+      "title": "Free Text Tools Online \u2014 Word Counter, Case Converter & More | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "thumbnail-cropper",
+      "path": "tools/thumbnail-cropper.html",
+      "title": "Thumbnail Cropper for YouTube and Social Media | AgentB24",
+      "kind": "js_image",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "timezone-converter",
+      "path": "tools/timezone-converter.html",
+      "title": "Free Time Zone Converter Online \u2014 Convert Time Between Cities | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "unit-converter",
+      "path": "tools/unit-converter.html",
+      "title": "Free Unit Converter Online \u2014 Length, Weight, Temperature, Speed & Volume | AgentB24",
+      "kind": "numbers",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "url-shortener",
+      "path": "tools/url-shortener.html",
+      "title": "Free URL Shortener \u2013 Custom Short Links & QR Codes | AgentB24",
+      "kind": "fields",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": false
+      }
+    },
+    {
+      "slug": "utm-builder",
+      "path": "tools/utm-builder.html",
+      "title": "Free UTM Campaign URL Builder | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "uuid-generator",
+      "path": "tools/uuid-generator.html",
+      "title": "Secure UUID v4 Generator | AgentB24",
+      "kind": "js_developer",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "video-bitrate-calculator",
+      "path": "tools/video-bitrate-calculator.html",
+      "title": "Video Bitrate Calculator | AgentB24",
+      "kind": "js_media",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "video-compressor",
+      "path": "tools/video-compressor.html",
+      "title": "Compress Video Online Free \u2014 Private WebM Compressor | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "video-trimmer",
+      "path": "tools/video-trimmer.html",
+      "title": "Trim Video Online Free \u2014 Precise Private Video Cutter | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "volume-normalizer",
+      "path": "tools/volume-normalizer.html",
+      "title": "Normalize Audio Volume Online Free | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "watermark-remover",
+      "path": "tools/watermark-remover.html",
+      "title": "Image Watermark & Object Cleanup Studio | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "word-counter",
+      "path": "tools/word-counter.html",
+      "title": "Free Word Counter Online \u2014 Count Words, Characters & More | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "youtube-embed-generator",
+      "path": "tools/youtube-embed-generator.html",
+      "title": "Free YouTube Embed Code Generator \u2014 Custom Embed Builder | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "youtube-money-calculator",
+      "path": "tools/youtube-money-calculator.html",
+      "title": "Free YouTube Money Calculator \u2014 Estimate YouTube Earnings | AgentB24",
+      "kind": "slider",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": true,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "youtube-thumbnail-downloader",
+      "path": "tools/youtube-thumbnail-downloader.html",
+      "title": "Free YouTube Thumbnail Downloader \u2014 Download HD Thumbnails Instantly | AgentB24",
+      "kind": "fields",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "youtube-timestamp-generator",
+      "path": "tools/youtube-timestamp-generator.html",
+      "title": "Free YouTube Timestamp Generator \u2014 Create Video Chapters Instantly | AgentB24",
+      "kind": "textarea",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": true,
+        "number": true,
+        "textarea": true,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "youtube-tools",
+      "path": "tools/youtube-tools.html",
+      "title": "Free YouTube Tools Online \u2014 Thumbnail Downloader, Money Calculator & More | AgentB24",
+      "kind": "browse",
+      "traffic_score": 0.9,
+      "inventory_score": 0.95,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "youtube-video-to-audio",
+      "path": "tools/youtube-video-to-audio.html",
+      "title": "YouTube Video to MP3 Audio Converter | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": true,
+        "file": true
+      }
+    },
+    {
+      "slug": "youtube-watch-time-calculator",
+      "path": "tools/youtube-watch-time-calculator.html",
+      "title": "Free YouTube Watch Time Calculator \u2014 4000 Hours Monetization Tracker | AgentB24",
+      "kind": "slider",
+      "traffic_score": 0.5,
+      "inventory_score": 0.75,
+      "elements": {
+        "text": false,
+        "number": true,
+        "textarea": false,
+        "range": true,
+        "select": false,
+        "file": false
+      }
+    },
+    {
+      "slug": "zip-file-creator",
+      "path": "tools/zip-file-creator.html",
+      "title": "Free ZIP File Creator Online | AgentB24",
+      "kind": "upload",
+      "traffic_score": 0.5,
+      "inventory_score": 0.55,
+      "elements": {
+        "text": false,
+        "number": false,
+        "textarea": false,
+        "range": false,
+        "select": false,
+        "file": true
+      }
+    }
+  ]
+}

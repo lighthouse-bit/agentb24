@@ -1,0 +1,5 @@
+# One proxy per line. Lines starting with # are ignored.
+# Formats: http://user:pass@1.2.3.4:8080 | 1.2.3.4:8080 | socks5://user:pass@host:1080
+# Copy this file to proxies.txt. No proxies.txt = direct egress (still fingerprint-rotated).
+# http://user:pass@102.89.34.12:8080
+# socks5://user:pass@196.15.20.4:1080

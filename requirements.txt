@@ -1,0 +1,7 @@
+selenium>=4.20
+undetected-chromedriver>=3.5.5
+requests>=2.31
+python-dotenv>=1.0
+Faker>=25.0
+# Optional: only needed to drive socks5:// proxies from ip_rotator.py health checks.
+PySocks>=1.7.1

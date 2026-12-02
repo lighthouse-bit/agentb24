@@ -3,7 +3,7 @@
 .env
 .env.*
 !.env.example
-/data/*
+/data/visits.json
 !/data/.htaccess
 *.pem
 *.key
@@ -23,3 +23,14 @@
 /resume-premium-preview.png
 Thumbs.db
 .DS_Store
+
+# Traffic pipeline runtime artifacts.
+/logs/
+/proxies.txt
+profiles/
+tool-inventory.txt
+
+# Local debugging scratch scripts, never part of the site or pipeline.
+/_*.py
+/sig.err
+__pycache__/
