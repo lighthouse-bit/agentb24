@@ -1015,3 +1015,6 @@ footer {
 
   .hero h1 { font-size: 1.5rem; }
 }
+
+/* The hidden attribute must win over component display rules (grid, flex...). */
+[hidden] { display: none !important; }
