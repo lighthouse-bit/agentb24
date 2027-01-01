@@ -1,0 +1,36 @@
+<main id="main">
+  <section class="hm-hero">
+    <div class="ab-wrap">
+      <div>
+        <h1>{{COUNT}} free online tools, ready to use</h1>
+        <p class="hm-lead">Edit a PDF, shrink a video, make a QR code. Nothing to install and no account to create.</p>
+        <button type="button" class="hm-search" data-search>{{i:search}}<span>What do you need to do?</span><b>Search</b></button>
+        <p class="hm-try">Try <a href="/tools/pdf-merger.html">merge PDFs</a> <a href="/tools/image-background-remover.html">remove a background</a> <a href="/tools/temp-mail.html">temporary email</a></p>
+      </div>
+      <div class="bench">
+        <div><h2>QR code <a href="/tools/qr-code-generator.html" aria-label="Open the QR Code Generator">{{i:arrow-right}}</a></h2><input type="text" id="b-url" value="https://agentb24.com" aria-label="Link for the QR code" spellcheck="false"><div class="qr" id="b-qr"></div></div>
+        <div><h2>Word count <a href="/tools/word-counter.html" aria-label="Open the Word Counter">{{i:arrow-right}}</a></h2><textarea id="b-text" aria-label="Text to count">Type here and watch the numbers change. This one is real, and so are the others.</textarea><div class="cnt"><span><b id="b-words">0</b>words</span><span><b id="b-chars">0</b>characters</span></div></div>
+        <div><h2>Password <a href="/tools/password-generator.html" aria-label="Open the Password Generator">{{i:arrow-right}}</a></h2><output id="b-pass"></output><div class="row"><button type="button" id="b-copy">{{i:copy}}<span>Copy</span></button><button type="button" id="b-new">{{i:refresh-cw}}<span>New</span></button></div></div>
+        <div><h2>Color <a href="/tools/color-picker.html" aria-label="Open the Color Picker">{{i:arrow-right}}</a></h2><label class="sw"><input type="color" id="b-col" value="#FF6B4A" aria-label="Pick a color"></label><div class="hex"><span id="b-hex"></span><span id="b-rgb"></span></div></div>
+      </div>
+    </div>
+  </section>
+  <nav class="hm-chips" aria-label="Tool categories"><div class="ab-wrap">{{CHIPS}}</div></nav>
+  <div class="hm-cats"><div class="ab-wrap">
+{{CATS}}
+  </div></div>
+  <section class="hm-priv"><div class="ab-wrap">
+    <div><h2>Most tools never see your files leave</h2>
+    <p>Merging a PDF, trimming a video or cleaning up a photo happens inside your own browser. The file isn’t uploaded, so there is no copy of it on our side.</p>
+    <p>A few tools do need the internet to work, such as Temporary Email, the URL Shortener and live currency rates.</p></div>
+    <svg class="pic" viewBox="0 0 620 380" role="img" aria-label="A laptop with a document going in and coming out finished, without leaving the screen">
+      <ellipse cx="310" cy="352" rx="280" ry="16" fill="#16133b" opacity=".14"/>
+      <rect x="92" y="24" width="436" height="284" rx="24" fill="#16133b"/><rect x="110" y="42" width="400" height="248" rx="10" fill="#4f46e5"/>
+      <path d="M110 200q90-70 200-22t200-46v148a10 10 0 0 1-10 10H120a10 10 0 0 1-10-10z" fill="#372fc4"/>
+      <path d="M40 308h540l-20 30a18 18 0 0 1-15 8H75a18 18 0 0 1-15-8z" fill="#2b2763"/><path d="M258 308h104l-6 11h-92z" fill="#16133b"/>
+      <g transform="rotate(-7 196 170)"><path d="M146 100h72l30 30v112a8 8 0 0 1-8 8h-94a8 8 0 0 1-8-8V108a8 8 0 0 1 8-8z" fill="#fff"/><path d="M218 100l30 30h-22a8 8 0 0 1-8-8z" fill="#d5c4ff"/><g stroke="#c9c6e4" stroke-width="8" stroke-linecap="round"><path d="M158 152h64M158 174h72M158 196h50M158 218h66"/></g></g>
+      <path d="M272 172h64" stroke="#ffdf5e" stroke-width="12" stroke-linecap="round"/><path d="M322 150l24 22-24 22" fill="none" stroke="#ffdf5e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="rotate(5 420 172)"><path d="M376 116h58l26 26v84a8 8 0 0 1-8 8h-76a8 8 0 0 1-8-8v-102a8 8 0 0 1 8-8z" fill="#fff"/><path d="M434 116l26 26h-18a8 8 0 0 1-8-8z" fill="#bdebb0"/><circle cx="414" cy="184" r="27" fill="#bdebb0"/><path d="M402 185l9 9 16-19" fill="none" stroke="#16133b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </svg>
+  </div></section>
+</main>

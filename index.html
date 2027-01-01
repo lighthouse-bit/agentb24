@@ -88,6 +88,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://agentb24.com/","name":"AgentB24","logo":"https://agentb24.com/assets/img/favicon.png","@type":"Organization"}</script>
   <!-- /AgentB24 SEO Pack -->
   <link rel="stylesheet" href="assets/css/ads.css">
+<!-- UI --><link rel="stylesheet" href="/assets/css/site.css?v=1f026db9"><!-- /UI -->
 </head>
 
 
@@ -96,44 +97,7 @@
   <!-- =============================================
        HEADER / NAVIGATION
   ============================================== -->
-  <header>
-    <div class="nav-container">
-      <!-- Logo -->
-      <a href="/" class="logo">
-        <div class="logo-icon">🛠</div>
-        AgentB24
-      </a>
-
-      <!-- Desktop Navigation -->
-      <nav class="nav-links">
-        <a href="/">Home</a>
-        <a href="/tools/word-counter.html">Text Tools</a>
-        <a href="/tools/image-to-base64.html">Image Tools</a>
-        <a href="/tools/json-formatter.html">Dev Tools</a>
-        <a href="/tools/percentage-calculator.html">Calculators</a>
-        <a href="/tools/pdf-merger.html">PDF Tools</a>
-        <a href="/about.html">About</a>
-      </nav>
-
-      <!-- Mobile Hamburger Button -->
-      <button class="hamburger" id="hamburger" aria-label="Open menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-
-    <!-- Mobile Navigation Menu -->
-    <nav class="mobile-menu" id="mobile-menu">
-      <a href="/">Home</a>
-      <a href="/tools/word-counter.html">Text Tools</a>
-      <a href="/tools/image-to-base64.html">Image Tools</a>
-      <a href="/tools/json-formatter.html">Dev Tools</a>
-      <a href="/tools/percentage-calculator.html">Calculators</a>
-      <a href="/tools/pdf-merger.html">PDF Tools</a>
-      <a href="/about.html">About</a>
-    </nav>
-  </header>
+  <header class="ab-head"><div class="ab-wrap ab-bar"><a class="ab-logo" href="/"><i><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#wrench"/></svg></i>AgentB24</a><nav class="ab-nav" aria-label="Main"><button type="button" class="ab-keep" data-mega aria-expanded="false" aria-controls="ab-mega">All tools <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"/></svg></button><a href="/tools/pdf-tools.html">PDF</a><a href="/tools/image-tools.html">Images</a><a href="/tools/media-tools.html">Audio and video</a><a href="/tools/text-tools.html">Text</a><a href="/about.html">About</a></nav><button type="button" class="ab-find" data-search aria-label="Search tools"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button><button type="button" class="ab-burger" data-mega aria-expanded="false" aria-controls="ab-mega" aria-label="Menu"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#menu"/></svg></button></div><div class="ab-mega" id="ab-mega" hidden><div class="ab-wrap"><a href="/tools/text-tools.html"><span class="ab-tile" style="--cat:#FFDF7E"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#type"/></svg></span><span>Text tools<small>7 tools</small></span></a><a href="/tools/pdf-tools.html"><span class="ab-tile" style="--cat:#FFB3AD"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-text"/></svg></span><span>PDF tools<small>13 tools</small></span></a><a href="/tools/image-tools.html"><span class="ab-tile" style="--cat:#D5C4FF"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#image"/></svg></span><span>Image tools<small>12 tools</small></span></a><a href="/tools/media-tools.html"><span class="ab-tile" style="--cat:#FFC79A"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#clapperboard"/></svg></span><span>Audio and video<small>12 tools</small></span></a><a href="/tools/developer-tools.html"><span class="ab-tile" style="--cat:#A9DEFF"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#code-xml"/></svg></span><span>Developer tools<small>20 tools</small></span></a><a href="/tools/education-tools.html"><span class="ab-tile" style="--cat:#BDEBB0"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#graduation-cap"/></svg></span><span>Education tools<small>9 tools</small></span></a><a href="/tools/converters.html"><span class="ab-tile" style="--cat:#A6ECDD"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-left-right"/></svg></span><span>Converters<small>7 tools</small></span></a><a href="/tools/youtube-tools.html"><span class="ab-tile" style="--cat:#FFA9C0"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#youtube"/></svg></span><span>YouTube tools<small>6 tools</small></span></a><a href="/tools/calculators.html"><span class="ab-tile" style="--cat:#DCE88F"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#calculator"/></svg></span><span>Calculators<small>3 tools</small></span></a><a href="/tools/email-tools.html"><span class="ab-tile" style="--cat:#F6BEEA"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#mail"/></svg></span><span>Email tools<small>2 tools</small></span></a><a class="ab-plain" href="/about.html">About AgentB24</a></div></div></header>
 
   <!-- =============================================
        TOP AD BANNER
@@ -150,278 +114,56 @@
   <!-- =============================================
        MAIN CONTENT
   ============================================== -->
-  <main>
-
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <h1>Free Online Tools for Everyone</h1>
-    <p>80+ powerful browser-based tools. No sign-up, no installation. Just open and use — completely free.</p>
-
-    <!-- Search Bar -->
-    <div class="search-bar">
-      <input type="text"
-             id="tool-search"
-             placeholder="🔍 Search tools... e.g. word counter"
-             aria-label="Search for a tool" />
-      <button type="button">Search</button>
+  <main id="main">
+  <section class="hm-hero">
+    <div class="ab-wrap">
+      <div>
+        <h1>85 free online tools, ready to use</h1>
+        <p class="hm-lead">Edit a PDF, shrink a video, make a QR code. Nothing to install and no account to create.</p>
+        <button type="button" class="hm-search" data-search><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#search"/></svg><span>What do you need to do?</span><b>Search</b></button>
+        <p class="hm-try">Try <a href="/tools/pdf-merger.html">merge PDFs</a> <a href="/tools/image-background-remover.html">remove a background</a> <a href="/tools/temp-mail.html">temporary email</a></p>
+      </div>
+      <div class="bench">
+        <div><h2>QR code <a href="/tools/qr-code-generator.html" aria-label="Open the QR Code Generator"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></a></h2><input type="text" id="b-url" value="https://agentb24.com" aria-label="Link for the QR code" spellcheck="false"><div class="qr" id="b-qr"></div></div>
+        <div><h2>Word count <a href="/tools/word-counter.html" aria-label="Open the Word Counter"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></a></h2><textarea id="b-text" aria-label="Text to count">Type here and watch the numbers change. This one is real, and so are the others.</textarea><div class="cnt"><span><b id="b-words">0</b>words</span><span><b id="b-chars">0</b>characters</span></div></div>
+        <div><h2>Password <a href="/tools/password-generator.html" aria-label="Open the Password Generator"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></a></h2><output id="b-pass"></output><div class="row"><button type="button" id="b-copy"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#copy"/></svg><span>Copy</span></button><button type="button" id="b-new"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#refresh-cw"/></svg><span>New</span></button></div></div>
+        <div><h2>Color <a href="/tools/color-picker.html" aria-label="Open the Color Picker"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></a></h2><label class="sw"><input type="color" id="b-col" value="#FF6B4A" aria-label="Pick a color"></label><div class="hex"><span id="b-hex"></span><span id="b-rgb"></span></div></div>
+      </div>
     </div>
   </section>
-
-  <!-- CATEGORIES SECTION -->
-  <section class="tools-section container">
-    <div class="categories-grid">
-
-      <!-- Text Tools -->
-      <a href="/tools/text-tools.html" class="category-card">
-
-        <div class="category-card-icon">📝</div>
-        <div class="category-card-body">
-          <h3>Text Tools</h3>
-          <p>Word counter, case converter, Lorem Ipsum generator, Base64 encoder and more.</p>
-          <div class="category-card-tools">
-            <span>Word Counter</span>
-            <span>Case Converter</span>
-            <span>Lorem Ipsum</span>
-            <span>Base64 Encoder</span>
-            <span>Resume Builder</span>
-            <span>Signature Generator</span>
-            <span>Document Scanner</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- Developer Tools -->
-      <a href="/tools/developer-tools.html" class="category-card">
-        <div class="category-card-icon">💻</div>
-        <div class="category-card-body">
-          <h3>Developer Tools</h3>
-          <p>Shorten URLs, format JSON, generate passwords, create QR codes and more.</p>
-          <div class="category-card-tools">
-            <span>JSON Formatter</span>
-            <span>Password Generator</span>
-            <span>Color Picker</span>
-            <span>QR Code Generator</span>
-            <span>URL Shortener</span>
-            <span>File Encryptor</span>
-            <span>ZIP Creator</span>
-            <span>Barcode Scanner</span>
-            <span>Audio &amp; Video Tools</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- Education Tools -->
-      <a href="/tools/education-tools.html" class="category-card">
-        <div class="category-card-icon">🎓</div>
-        <div class="category-card-body"><h3>Education Tools</h3><p>Plan lessons, build rubrics and quizzes, analyze attendance, calculate grades, and create study materials.</p><div class="category-card-tools"><span>Lesson Planner</span><span>Grade Calculator</span><span>Certificate Generator</span><span>Flashcard Maker</span></div></div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- Image Tools -->
-      <a href="/tools/image-tools.html" class="category-card">
-        <div class="category-card-icon">🖼️</div>
-        <div class="category-card-body">
-          <h3>Image Tools</h3>
-          <p>Image to Base64, image resizer, image compressor and more.</p>
-          <div class="category-card-tools">
-            <span>Image to Base64</span>
-            <span>Image Resizer</span>
-            <span>Image Compressor</span>
-            <span>Image Cropper</span>
-            <span>Background Remover</span>
-            <span>Format Converter</span>
-            <span>EXIF Cleaner</span>
-            <span>Passport Photos</span>
-            <span>Image Upscaler</span>
-            <span>Thumbnail Cropper</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- Calculators -->
-      <a href="/tools/calculators.html" class="category-card">
-        <div class="category-card-icon">📊</div>
-        <div class="category-card-body">
-          <h3>Calculators</h3>
-          <p>Percentage calculator and more useful calculators for everyday math.</p>
-          <div class="category-card-tools">
-            <span>Percentage Calculator</span>
-            <span>Date Calculator</span>
-            <span>Invoice Generator</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- PDF Tools -->
-      <a href="/tools/pdf-tools.html" class="category-card">
-        <div class="category-card-icon">📄</div>
-        <div class="category-card-body">
-          <h3>PDF Tools</h3>
-          <p>Merge, split, compress, rotate, watermark, edit and convert PDF files — all free.</p>
-          <div class="category-card-tools">
-            <span>PDF Merger</span>
-            <span>PDF Editor</span>
-            <span>PDF Compressor</span>
-            <span>Docs to PDF</span>
-            <span>PDF to Image</span>
-            <span>PDF Password Tool</span>
-            <span>Document Scanner</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- Email Tools -->
-      <a href="/tools/email-tools.html" class="category-card">
-        <div class="category-card-icon">📧</div>
-        <div class="category-card-body">
-          <h3>Email Tools</h3>
-          <p>Disposable temp mail and professional email generator for any situation.</p>
-          <div class="category-card-tools">
-            <span>Temp Mail</span>
-            <span>Email Generator</span>
-            <span>Sick Leave</span>
-            <span>Resignation</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- Converters -->
-      <a href="/tools/converters.html" class="category-card">
-        <div class="category-card-icon">📐</div>
-        <div class="category-card-body">
-          <h3>Converters</h3>
-          <p>Unit converter, currency rates, time zones, number to words, Roman numerals, binary/hex and CSV to JSON.</p>
-          <div class="category-card-tools">
-            <span>Unit Converter</span>
-            <span>Currency Converter</span>
-            <span>Time Zone</span>
-            <span>CSV ↔ JSON</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- YouTube Tools -->
-      <a href="/tools/youtube-tools.html" class="category-card">
-        <div class="category-card-icon">▶️</div>
-        <div class="category-card-body">
-          <h3>YouTube Tools</h3>
-          <p>Thumbnail downloader, money calculator, watch time tracker, embed code generator and timestamp creator.</p>
-          <div class="category-card-tools">
-            <span>Thumbnail Downloader</span>
-            <span>Money Calculator</span>
-            <span>Watch Time Tracker</span>
-            <span>Timestamp Generator</span>
-            <span>Video to Audio</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-      <!-- Audio & Video Tools -->
-      <a href="/tools/media-tools.html" class="category-card">
-        <div class="category-card-icon">🎬</div>
-        <div class="category-card-body">
-          <h3>Audio &amp; Video Tools</h3>
-          <p>Trim audio and video, compress large videos, and edit MP3 metadata directly in your browser.</p>
-          <div class="category-card-tools">
-            <span>Video Trimmer</span>
-            <span>Video Compressor</span>
-            <span>Audio Trimmer</span>
-            <span>Audio Metadata</span>
-            <span>BPM Detector</span>
-            <span>Subtitle Formatter</span>
-          </div>
-        </div>
-        <div class="category-card-arrow">Explore →</div>
-      </a>
-
-    </div>
-  </section>
-
+  <nav class="hm-chips" aria-label="Tool categories"><div class="ab-wrap"><a href="#text" style="--cat:#FFDF7E"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#type"/></svg>Text tools</a><a href="#pdf" style="--cat:#FFB3AD"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-text"/></svg>PDF tools</a><a href="#image" style="--cat:#D5C4FF"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#image"/></svg>Image tools</a><a href="#media" style="--cat:#FFC79A"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#clapperboard"/></svg>Audio and video</a><a href="#dev" style="--cat:#A9DEFF"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#code-xml"/></svg>Developer tools</a><a href="#edu" style="--cat:#BDEBB0"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#graduation-cap"/></svg>Education tools</a><a href="#convert" style="--cat:#A6ECDD"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-left-right"/></svg>Converters</a><a href="#youtube" style="--cat:#FFA9C0"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#youtube"/></svg>YouTube tools</a><a href="#calc" style="--cat:#DCE88F"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#calculator"/></svg>Calculators</a><a href="#email" style="--cat:#F6BEEA"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#mail"/></svg>Email tools</a></div></nav>
+  <div class="hm-cats"><div class="ab-wrap">
+<section class="hm-cat" id="text" style="--cat:#FFDF7E"><a class="hm-side" href="/tools/text-tools.html"><h2>Text tools</h2><p>Write, count, convert and sign.</p><b>See all 7 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#type"/></svg></a><div class="hm-list"><a href="/tools/word-counter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#letter-text"/></svg></span><span>Word Counter<small>Count words, characters, sentences, and paragraphs instantly. Supports reading time estimate too.</small></span></a><a href="/tools/case-converter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#case-sensitive"/></svg></span><span>Case Converter<small>Convert text to UPPERCASE, lowercase, Title Case, Sentence case, or camelCase instantly.</small></span></a><a href="/tools/lorem-ipsum-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#pilcrow"/></svg></span><span>Lorem Ipsum Generator<small>Generate placeholder Lorem Ipsum text for design mockups and prototypes. Choose paragraphs or words.</small></span></a><a href="/tools/base64-encoder.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#binary"/></svg></span><span>Base64 Encoder / Decoder<small>Encode any text or string to Base64 format, or decode Base64 back to plain text instantly.</small></span></a><a href="/tools/resume-builder.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-user"/></svg></span><span>Resume / CV Builder<small>Create a clean professional resume and save it as a PDF from your browser.</small></span></a><a href="/tools/signature-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#signature"/></svg></span><span>Signature Generator<small>Draw or type a signature and download it as a transparent PNG.</small></span></a><a href="/tools/document-scanner.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#scan-text"/></svg></span><span>Document Scanner<small>Scan paper documents with your camera, enhance them, and export PDF, image, TXT, DOC, or HTML files.</small></span></a></div></section>
+<section class="hm-cat" id="pdf" style="--cat:#FFB3AD"><a class="hm-side" href="/tools/pdf-tools.html"><h2>PDF tools</h2><p>Merge, split, edit, lock and convert.</p><b>See all 13 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-text"/></svg></a><div class="hm-list"><a href="/tools/pdf-merger.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#combine"/></svg></span><span>PDF Merger<small>Combine multiple PDF files into one single document. Drag and drop to reorder pages before merging.</small></span></a><a href="/tools/pdf-splitter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#split"/></svg></span><span>PDF Splitter<small>Split a PDF into individual pages or extract a custom page range into a new PDF document.</small></span></a><a href="/tools/pdf-to-text.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-type"/></svg></span><span>PDF to Text<small>Extract all text content from any PDF file instantly. Copy or download the extracted text as a .txt file.</small></span></a><a href="/tools/image-to-pdf.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#images"/></svg></span><span>Image to PDF<small>Convert JPG, PNG, or WebP images into a PDF document. Add multiple images — each becomes one page.</small></span></a><a href="/tools/pdf-page-counter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#files"/></svg></span><span>PDF Page Counter<small>Instantly count the number of pages in any PDF file. Also shows file size, title, and author metadata.</small></span></a><a href="/tools/pdf-rotate.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#rotate-cw"/></svg></span><span>PDF Rotate<small>Rotate all pages of a PDF by 90°, 180°, or 270°. Fix upside-down or sideways PDFs in one click.</small></span></a><a href="/tools/pdf-watermark.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#droplets"/></svg></span><span>PDF Watermark<small>Add a custom diagonal text watermark to every page of your PDF. Choose color, size, and opacity.</small></span></a><a href="/tools/pdf-compressor.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#minimize-2"/></svg></span><span>PDF Compressor<small>Reduce your PDF file size by removing redundant metadata and re-optimizing document structure.</small></span></a><a href="/tools/pdf-editor.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-pen-line"/></svg></span><span>PDF Editor<small>Click any text in a PDF to edit it. Add new text anywhere on any page. Draw, type or upload a signature.</small></span></a><a href="/tools/docs-to-pdf.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-output"/></svg></span><span>Docs to PDF<small>Convert DOCX, TXT, Markdown, and HTML files to PDF instantly. Upload a file or paste content directly.</small></span></a><a href="/tools/pdf-to-image.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-image"/></svg></span><span>PDF to JPG / PNG<small>Convert every PDF page into a high-resolution JPG or PNG image without uploading it.</small></span></a><a href="/tools/pdf-protector-unlocker.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#lock-keyhole"/></svg></span><span>PDF Protector / Unlocker<small>Lock a PDF with AES-256 encryption, or remove a password you already know.</small></span></a></div></section>
+<section class="hm-cat" id="image" style="--cat:#D5C4FF"><a class="hm-side" href="/tools/image-tools.html"><h2>Image tools</h2><p>Resize, crop, clean up and convert.</p><b>See all 12 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#image"/></svg></a><div class="hm-list"><a href="/tools/image-to-base64.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-code"/></svg></span><span>Image to Base64<small>Convert any image file to a Base64 encoded string for embedding in HTML, CSS, or sending via APIs.</small></span></a><a href="/tools/image-resizer.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#scaling"/></svg></span><span>Image Resizer<small>Resize images by exact pixel dimensions or percentage. Maintains aspect ratio. Supports JPG, PNG, WebP.</small></span></a><a href="/tools/image-compressor.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#shrink"/></svg></span><span>Image Compressor<small>Compress PNG, JPG &amp; WebP images by up to 90% without visible quality loss. Batch compress multiple files.</small></span></a><a href="/tools/image-cropper.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#crop"/></svg></span><span>Image Cropper<small>Crop images to exact coordinates and dimensions, then export as PNG, JPG, or WebP.</small></span></a><a href="/tools/image-background-remover.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#eraser"/></svg></span><span>Background Remover<small>Remove a solid image background and export the result as a transparent PNG.</small></span></a><a href="/tools/image-format-converter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#image-down"/></svg></span><span>Image Format Converter<small>Convert images between JPG, PNG, and WebP formats locally in your browser.</small></span></a><a href="/tools/exif-metadata-remover.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#scan-eye"/></svg></span><span>EXIF Viewer &amp; Remover<small>Inspect hidden photo metadata and export a clean copy before sharing.</small></span></a><a href="/tools/passport-photo-maker.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#id-card"/></svg></span><span>Passport Photo Maker<small>Create standard ID photos and arrange multiple copies on a printable sheet.</small></span></a><a href="/tools/image-upscaler.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#image-upscale"/></svg></span><span>Image Upscaler<small>Enlarge images by 2×–4× or exact dimensions with progressive scaling, sharpening and enhancement presets.</small></span></a><a href="/tools/watermark-remover.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#wand-sparkles"/></svg></span><span>Watermark Remover<small>Repair a selected watermark area on images you own or may edit.</small></span></a><a href="/tools/thumbnail-cropper.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#proportions"/></svg></span><span>Thumbnail Cropper<small>Crop images to YouTube, social, square and vertical presets.</small></span></a></div></section>
+<section class="hm-cat" id="media" style="--cat:#FFC79A"><a class="hm-side" href="/tools/media-tools.html"><h2>Audio and video</h2><p>Trim, compress and fix your recordings.</p><b>See all 12 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#clapperboard"/></svg></a><div class="hm-list"><a href="/tools/video-trimmer.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#scissors"/></svg></span><span>Video Trimmer<small>Cut a video to exact start and end times and export the selected section as WebM.</small></span></a><a href="/tools/video-compressor.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-video"/></svg></span><span>Video Compressor<small>Reduce video dimensions and bitrate locally for smaller, easier-to-share files.</small></span></a><a href="/tools/audio-trimmer.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#audio-lines"/></svg></span><span>Audio Trimmer<small>Cut recordings or music to precise start and end times and export a WAV file.</small></span></a><a href="/tools/audio-metadata-editor.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#tags"/></svg></span><span>Audio Metadata Editor<small>Edit MP3 title, artist, album, year, and genre tags without changing audio quality.</small></span></a><a href="/tools/bpm-detector.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#activity"/></svg></span><span>BPM Detector<small>Analyze beat peaks and estimate a song’s tempo.</small></span></a><a href="/tools/volume-normalizer.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#volume-2"/></svg></span><span>Volume Normalizer<small>Normalize audio to a consistent target peak.</small></span></a><a href="/tools/silence-remover.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#mic-off"/></svg></span><span>Silence Remover<small>Remove long silent sections from recordings.</small></span></a><a href="/tools/subtitle-formatter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#captions"/></svg></span><span>Subtitle Formatter<small>Format, shift and convert SRT and WebVTT subtitles.</small></span></a><a href="/tools/video-bitrate-calculator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#gauge"/></svg></span><span>Video Bitrate Calculator<small>Calculate bitrate for a target duration and file size.</small></span></a><a href="/tools/safe-area-calculator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#smartphone"/></svg></span><span>Safe Area Calculator<small>Calculate title-safe and action-safe pixel guides.</small></span></a><a href="/tools/lut-organizer.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#palette"/></svg></span><span>LUT Organizer<small>Inspect LUT metadata and export an inventory manifest.</small></span></a><a href="/tools/frame-rate-converter-guide.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#film"/></svg></span><span>Frame-rate Converter Guide<small>Calculate frame changes and conversion approaches.</small></span></a></div></section>
+<section class="hm-cat" id="dev" style="--cat:#A9DEFF"><a class="hm-side" href="/tools/developer-tools.html"><h2>Developer tools</h2><p>Format, test, encode and generate.</p><b>See all 20 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#code-xml"/></svg></a><div class="hm-list"><a href="/tools/url-shortener.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#link"/></svg></span><span>URL Shortener<small>Create short links with custom endings, optional expiry and downloadable QR codes.</small></span></a><a href="/tools/json-formatter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#braces"/></svg></span><span>JSON Formatter<small>Beautify, minify, and validate JSON data with syntax highlighting. Easily spot errors in your JSON.</small></span></a><a href="/tools/password-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#key-round"/></svg></span><span>Password Generator<small>Generate strong, secure, random passwords with custom length, symbols, numbers, and uppercase settings.</small></span></a><a href="/tools/color-picker.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#pipette"/></svg></span><span>Color Picker<small>Pick any color and instantly convert between HEX, RGB, HSL formats. Copy values with one click.</small></span></a><a href="/tools/qr-code-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#qr-code"/></svg></span><span>QR Code Generator<small>Generate QR codes for URLs, WiFi, email, phone, SMS, vCard contacts, and locations. Download as PNG or SVG.</small></span></a><a href="/tools/file-encryptor.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#file-lock-2"/></svg></span><span>File Encryptor<small>Encrypt and decrypt any file using password-based AES-256-GCM encryption.</small></span></a><a href="/tools/zip-file-creator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#folder-archive"/></svg></span><span>ZIP File Creator<small>Bundle multiple files into a standard ZIP archive entirely in your browser.</small></span></a><a href="/tools/barcode-generator-scanner.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#barcode"/></svg></span><span>Barcode Generator &amp; Scanner<small>Create printable retail barcodes or scan a supported barcode from an image.</small></span></a><a href="/tools/utm-builder.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#megaphone"/></svg></span><span>UTM Builder<small>Create correctly encoded campaign URLs for analytics.</small></span></a><a href="/tools/jwt-decoder.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#shield-check"/></svg></span><span>JWT Decoder<small>Inspect JWT headers, payload claims and expiry locally.</small></span></a><a href="/tools/regex-tester.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#regex"/></svg></span><span>Regex Tester<small>Evaluate JavaScript regex matches and capture groups.</small></span></a><a href="/tools/api-tester.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#send"/></svg></span><span>API Tester<small>Send browser HTTP requests and inspect responses.</small></span></a><a href="/tools/uuid-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#fingerprint"/></svg></span><span>UUID Generator<small>Generate secure UUID v4 identifiers in bulk.</small></span></a><a href="/tools/cron-builder.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#calendar-clock"/></svg></span><span>Cron Builder<small>Build standard five-field cron schedules.</small></span></a><a href="/tools/sql-formatter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#database"/></svg></span><span>SQL Formatter<small>Format or minify SQL queries in the browser.</small></span></a><a href="/tools/markdown-preview.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#hash"/></svg></span><span>Markdown Preview<small>Write Markdown with a safe live HTML preview.</small></span></a></div></section>
+<section class="hm-cat" id="edu" style="--cat:#BDEBB0"><a class="hm-side" href="/tools/education-tools.html"><h2>Education tools</h2><p>Plan lessons, grade and make quizzes.</p><b>See all 9 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#graduation-cap"/></svg></a><div class="hm-list"><a href="/tools/lesson-planner.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#notebook-pen"/></svg></span><span>Lesson Planner<small>Build timed lesson plans with objectives, materials, activities and assessment.</small></span></a><a href="/tools/rubric-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#table-2"/></svg></span><span>Rubric Generator<small>Create printable scoring rubrics with custom criteria and levels.</small></span></a><a href="/tools/quiz-randomizer.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#shuffle"/></svg></span><span>Quiz Randomizer<small>Shuffle questions into multiple printable quiz versions.</small></span></a><a href="/tools/attendance-analyzer.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#user-check"/></svg></span><span>Attendance Analyzer<small>Calculate attendance rates and identify at-risk students.</small></span></a><a href="/tools/grade-calculator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#chart-column"/></svg></span><span>Grade Calculator<small>Calculate weighted grades across assignments and exams.</small></span></a><a href="/tools/certificate-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#award"/></svg></span><span>Certificate Generator<small>Create personalized printable achievement certificates.</small></span></a><a href="/tools/seating-planner.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#armchair"/></svg></span><span>Seating Planner<small>Randomize student names into a printable classroom layout.</small></span></a><a href="/tools/citation-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#quote"/></svg></span><span>Citation Generator<small>Format website citations in APA, MLA and Chicago styles.</small></span></a><a href="/tools/flashcard-maker.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#gallery-horizontal-end"/></svg></span><span>Flashcard Maker<small>Create, flip, shuffle and export digital flashcards.</small></span></a></div></section>
+<section class="hm-cat" id="convert" style="--cat:#A6ECDD"><a class="hm-side" href="/tools/converters.html"><h2>Converters</h2><p>Units, money, time zones and numbers.</p><b>See all 7 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-left-right"/></svg></a><div class="hm-list"><a href="/tools/unit-converter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#ruler"/></svg></span><span>Unit Converter<small>Convert length, weight, temperature, speed and volume. Supports 50+ units across 5 categories instantly.</small></span></a><a href="/tools/currency-converter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#banknote"/></svg></span><span>Currency Converter<small>Convert between 170+ world currencies with live exchange rates updated daily. Perfect for travel and business.</small></span></a><a href="/tools/timezone-converter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#globe"/></svg></span><span>Time Zone Converter<small>Convert time between any two time zones worldwide. Essential for remote teams and international scheduling.</small></span></a><a href="/tools/number-to-words.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#spell-check"/></svg></span><span>Number to Words<small>Convert any number into written English words. Perfect for cheques, legal documents and financial writing.</small></span></a><a href="/tools/roman-numeral-converter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#columns-3"/></svg></span><span>Roman Numeral Converter<small>Convert numbers to Roman numerals and back. Supports numbers from 1 to 3,999 instantly.</small></span></a><a href="/tools/binary-hex-converter.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#cpu"/></svg></span><span>Binary / Hex / Decimal<small>Convert between binary, hexadecimal, decimal and octal number systems. Essential for developers and students.</small></span></a><a href="/tools/csv-to-json.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#table-properties"/></svg></span><span>CSV ↔ JSON Converter<small>Convert CSV data to JSON and JSON back to CSV instantly. Upload a file or paste data directly.</small></span></a></div></section>
+<section class="hm-cat" id="youtube" style="--cat:#FFA9C0"><a class="hm-side" href="/tools/youtube-tools.html"><h2>YouTube tools</h2><p>Thumbnails, timestamps and earnings.</p><b>See all 6 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#youtube"/></svg></a><div class="hm-list"><a href="/tools/youtube-thumbnail-downloader.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#download"/></svg></span><span>YouTube Thumbnail Downloader<small>Download any YouTube video thumbnail in all available resolutions — HD, SD, and more. Just paste the video URL.</small></span></a><a href="/tools/youtube-money-calculator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#circle-dollar-sign"/></svg></span><span>YouTube Money Calculator<small>Estimate how much a YouTube channel earns based on views, niche, and CPM rates. Includes monthly and yearly projections.</small></span></a><a href="/tools/youtube-watch-time-calculator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#timer"/></svg></span><span>YouTube Watch Time Calculator<small>Calculate how many views you need to reach YouTube&#x27;s 4,000 watch hour requirement for monetization.</small></span></a><a href="/tools/youtube-embed-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#square-play"/></svg></span><span>YouTube Embed Code Generator<small>Generate fully customized YouTube embed code with controls for autoplay, loop, start time, size, and privacy mode.</small></span></a><a href="/tools/youtube-timestamp-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#list-video"/></svg></span><span>YouTube Timestamp Generator<small>Create YouTube chapter timestamps with titles. Add as many chapters as you need and copy the formatted list ready to paste into your description.</small></span></a><a href="/tools/youtube-video-to-audio.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#music"/></svg></span><span>YouTube Video to Audio Converter<small>Convert a YouTube video you own from a local MP4 or WebM file into high-quality MP3 audio.</small></span></a></div></section>
+<section class="hm-cat" id="calc" style="--cat:#DCE88F"><a class="hm-side" href="/tools/calculators.html"><h2>Calculators</h2><p>Percentages, dates and invoices.</p><b>See all 3 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#calculator"/></svg></a><div class="hm-list"><a href="/tools/percentage-calculator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#percent"/></svg></span><span>Percentage Calculator<small>Quickly calculate percentages, percentage increases, decreases, and differences between two numbers.</small></span></a><a href="/tools/date-calculator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#calendar-days"/></svg></span><span>Date Calculator Suite<small>Calculate exact age, date differences, working days, and future deadlines.</small></span></a><a href="/tools/invoice-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#receipt-text"/></svg></span><span>Invoice Generator<small>Create professional invoices with automatic totals and save them as PDF.</small></span></a></div></section>
+<section class="hm-cat" id="email" style="--cat:#F6BEEA"><a class="hm-side" href="/tools/email-tools.html"><h2>Email tools</h2><p>Throwaway inboxes and ready-made emails.</p><b>See all 2 <svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#arrow-right"/></svg></b><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#mail"/></svg></a><div class="hm-list"><a href="/tools/temp-mail.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#inbox"/></svg></span><span>Temporary Email<small>Get an instant disposable email address. Receive emails in real-time. Protect your real inbox from spam and unwanted sign-ups.</small></span></a><a href="/tools/email-generator.html"><span class="ab-tile"><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#mail-plus"/></svg></span><span>Professional Email Generator<small>Generate perfectly worded professional emails for any situation. Fill in the blanks, choose a tone, and copy or download instantly.</small></span></a></div></section>
+  </div></div>
+  <section class="hm-priv"><div class="ab-wrap">
+    <div><h2>Most tools never see your files leave</h2>
+    <p>Merging a PDF, trimming a video or cleaning up a photo happens inside your own browser. The file isn’t uploaded, so there is no copy of it on our side.</p>
+    <p>A few tools do need the internet to work, such as Temporary Email, the URL Shortener and live currency rates.</p></div>
+    <svg class="pic" viewBox="0 0 620 380" role="img" aria-label="A laptop with a document going in and coming out finished, without leaving the screen">
+      <ellipse cx="310" cy="352" rx="280" ry="16" fill="#16133b" opacity=".14"/>
+      <rect x="92" y="24" width="436" height="284" rx="24" fill="#16133b"/><rect x="110" y="42" width="400" height="248" rx="10" fill="#4f46e5"/>
+      <path d="M110 200q90-70 200-22t200-46v148a10 10 0 0 1-10 10H120a10 10 0 0 1-10-10z" fill="#372fc4"/>
+      <path d="M40 308h540l-20 30a18 18 0 0 1-15 8H75a18 18 0 0 1-15-8z" fill="#2b2763"/><path d="M258 308h104l-6 11h-92z" fill="#16133b"/>
+      <g transform="rotate(-7 196 170)"><path d="M146 100h72l30 30v112a8 8 0 0 1-8 8h-94a8 8 0 0 1-8-8V108a8 8 0 0 1 8-8z" fill="#fff"/><path d="M218 100l30 30h-22a8 8 0 0 1-8-8z" fill="#d5c4ff"/><g stroke="#c9c6e4" stroke-width="8" stroke-linecap="round"><path d="M158 152h64M158 174h72M158 196h50M158 218h66"/></g></g>
+      <path d="M272 172h64" stroke="#ffdf5e" stroke-width="12" stroke-linecap="round"/><path d="M322 150l24 22-24 22" fill="none" stroke="#ffdf5e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="rotate(5 420 172)"><path d="M376 116h58l26 26v84a8 8 0 0 1-8 8h-76a8 8 0 0 1-8-8v-102a8 8 0 0 1 8-8z" fill="#fff"/><path d="M434 116l26 26h-18a8 8 0 0 1-8-8z" fill="#bdebb0"/><circle cx="414" cy="184" r="27" fill="#bdebb0"/><path d="M402 185l9 9 16-19" fill="none" stroke="#16133b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </svg>
+  </div></section>
 </main>
 
   <!-- =============================================
        FOOTER
   ============================================== -->
-  <footer>
-    <div class="footer-grid">
-
-      <!-- Brand -->
-      <div class="footer-brand">
-        <a href="/" class="logo">
-          <div class="logo-icon">🛠</div>
-          AgentB24
-        </a>
-        <p>Free online tools for everyone. No sign-up required, no software to install. Just open your browser and get things done.</p>
-      </div>
-
-      <!-- Text Tools -->
-      <div class="footer-col">
-        <h4>Text Tools</h4>
-        <ul>
-          <li><a href="/tools/word-counter.html">Word Counter</a></li>
-          <li><a href="/tools/case-converter.html">Case Converter</a></li>
-          <li><a href="/tools/lorem-ipsum-generator.html">Lorem Ipsum</a></li>
-          <li><a href="/tools/base64-encoder.html">Base64 Encoder</a></li>
-          <li><a href="/tools/document-scanner.html">Document Scanner</a></li>
-        </ul>
-      </div>
-
-      <!-- Dev Tools -->
-      <div class="footer-col">
-        <h4>Dev Tools</h4>
-        <ul>
-          <li><a href="/tools/json-formatter.html">JSON Formatter</a></li>
-          <li><a href="/tools/password-generator.html">Password Generator</a></li>
-          <li><a href="/tools/color-picker.html">Color Picker</a></li>
-          <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
-          <li><a href="/tools/url-shortener.html">URL Shortener</a></li>
-          <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
-        </ul>
-      </div>
-
-      <!-- Company -->
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="/about.html">About Us</a></li>
-          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="/about.html#contact">Contact</a></li>
-        </ul>
-      </div>
-
-      <!-- PDF Tools -->
-      <div class="footer-col">
-        <h4>PDF Tools</h4>
-        <ul>
-          <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
-          <li><a href="/tools/pdf-splitter.html">PDF Splitter</a></li>
-          <li><a href="/tools/pdf-to-text.html">PDF to Text</a></li>
-          <li><a href="/tools/image-to-pdf.html">Image to PDF</a></li>
-          <li><a href="/tools/pdf-page-counter.html">Page Counter</a></li>
-          <li><a href="/tools/pdf-rotate.html">PDF Rotate</a></li>
-          <li><a href="/tools/pdf-watermark.html">PDF Watermark</a></li>
-          <li><a href="/tools/pdf-compressor.html">PDF Compressor</a></li>
-          <li><a href="/tools/pdf-editor.html">PDF Editor</a></li>
-          <li><a href="/tools/document-scanner.html">Document Scanner</a></li>
-        </ul>
-      </div>
-
-    </div>
-
-    <!-- Footer Bottom Bar -->
-    <div class="footer-bottom">
-      <span>© 2025 AgentB24. All rights reserved.</span>
-      <span>Made with ❤️ for productivity</span>
-    </div>
-  </footer>
+  <footer class="ab-foot"><div class="ab-wrap"><div class="ab-top"><div class="ab-brand"><a class="ab-logo" href="/"><i><svg class="ab-i" aria-hidden="true"><use href="/assets/img/icons.svg#wrench"/></svg></i>AgentB24</a><p>Free tools for everyday jobs. Open one, use it and get on with your day.</p></div><div><h2>Categories</h2><ul><li><a href="/tools/text-tools.html">Text tools</a></li><li><a href="/tools/pdf-tools.html">PDF tools</a></li><li><a href="/tools/image-tools.html">Image tools</a></li><li><a href="/tools/media-tools.html">Audio and video</a></li><li><a href="/tools/developer-tools.html">Developer tools</a></li></ul></div><div><h2>More categories</h2><ul><li><a href="/tools/education-tools.html">Education tools</a></li><li><a href="/tools/converters.html">Converters</a></li><li><a href="/tools/youtube-tools.html">YouTube tools</a></li><li><a href="/tools/calculators.html">Calculators</a></li><li><a href="/tools/email-tools.html">Email tools</a></li></ul></div><div><h2>Handy tools</h2><ul><li><a href="/tools/pdf-merger.html">PDF Merger</a></li><li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li><li><a href="/tools/image-background-remover.html">Background Remover</a></li><li><a href="/tools/word-counter.html">Word Counter</a></li><li><a href="/tools/video-compressor.html">Video Compressor</a></li><li><a href="/tools/temp-mail.html">Temporary Email</a></li></ul></div><div><h2>AgentB24</h2><ul><li><a href="/about.html">About us</a></li><li><a href="/about.html#contact">Contact</a></li><li><a href="/privacy-policy.html">Privacy policy</a></li></ul></div></div><div class="ab-end"><span>© 2027 AgentB24</span><span>Free to use, no sign-up</span></div></div></footer>
 
   <!-- Toast Notification (used by JS) -->
   <div class="toast" id="toast"></div>
@@ -431,5 +173,6 @@
 
   <script src="assets/js/tracker.js?v=20261121-analytics2"></script>
 <script src="assets/js/ads.js?v=20270101-no-popunder"></script>
+<!-- UI --><script src="/assets/vendor/qrcode.min.js"></script><script src="/assets/js/tools-index.js?v=1f026db9"></script><script src="/assets/js/site.js?v=1f026db9"></script><!-- /UI -->
 </body>
 </html>

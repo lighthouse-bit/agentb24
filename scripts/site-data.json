@@ -1,0 +1,707 @@
+{
+ "categories": [
+  {
+   "id": "text",
+   "name": "Text tools",
+   "page": "text-tools",
+   "icon": "type",
+   "color": "#FFDF7E",
+   "about": "Write, count, convert and sign.",
+   "tools": [
+    "word-counter",
+    "case-converter",
+    "lorem-ipsum-generator",
+    "base64-encoder",
+    "resume-builder",
+    "signature-generator",
+    "document-scanner"
+   ]
+  },
+  {
+   "id": "pdf",
+   "name": "PDF tools",
+   "page": "pdf-tools",
+   "icon": "file-text",
+   "color": "#FFB3AD",
+   "about": "Merge, split, edit, lock and convert.",
+   "tools": [
+    "pdf-merger",
+    "pdf-splitter",
+    "pdf-to-text",
+    "image-to-pdf",
+    "pdf-page-counter",
+    "pdf-rotate",
+    "pdf-watermark",
+    "pdf-compressor",
+    "pdf-editor",
+    "docs-to-pdf",
+    "pdf-to-image",
+    "pdf-protector-unlocker",
+    "document-scanner"
+   ]
+  },
+  {
+   "id": "image",
+   "name": "Image tools",
+   "page": "image-tools",
+   "icon": "image",
+   "color": "#D5C4FF",
+   "about": "Resize, crop, clean up and convert.",
+   "tools": [
+    "image-to-base64",
+    "image-resizer",
+    "image-compressor",
+    "image-cropper",
+    "image-background-remover",
+    "image-format-converter",
+    "exif-metadata-remover",
+    "passport-photo-maker",
+    "image-upscaler",
+    "watermark-remover",
+    "thumbnail-cropper",
+    "document-scanner"
+   ]
+  },
+  {
+   "id": "media",
+   "name": "Audio and video",
+   "page": "media-tools",
+   "icon": "clapperboard",
+   "color": "#FFC79A",
+   "about": "Trim, compress and fix your recordings.",
+   "tools": [
+    "video-trimmer",
+    "video-compressor",
+    "audio-trimmer",
+    "audio-metadata-editor",
+    "bpm-detector",
+    "volume-normalizer",
+    "silence-remover",
+    "subtitle-formatter",
+    "video-bitrate-calculator",
+    "safe-area-calculator",
+    "lut-organizer",
+    "frame-rate-converter-guide"
+   ]
+  },
+  {
+   "id": "dev",
+   "name": "Developer tools",
+   "page": "developer-tools",
+   "icon": "code-xml",
+   "color": "#A9DEFF",
+   "about": "Format, test, encode and generate.",
+   "tools": [
+    "url-shortener",
+    "json-formatter",
+    "password-generator",
+    "color-picker",
+    "qr-code-generator",
+    "audio-metadata-editor",
+    "file-encryptor",
+    "zip-file-creator",
+    "barcode-generator-scanner",
+    "audio-trimmer",
+    "video-trimmer",
+    "video-compressor",
+    "utm-builder",
+    "jwt-decoder",
+    "regex-tester",
+    "api-tester",
+    "uuid-generator",
+    "cron-builder",
+    "sql-formatter",
+    "markdown-preview"
+   ]
+  },
+  {
+   "id": "edu",
+   "name": "Education tools",
+   "page": "education-tools",
+   "icon": "graduation-cap",
+   "color": "#BDEBB0",
+   "about": "Plan lessons, grade and make quizzes.",
+   "tools": [
+    "lesson-planner",
+    "rubric-generator",
+    "quiz-randomizer",
+    "attendance-analyzer",
+    "grade-calculator",
+    "certificate-generator",
+    "seating-planner",
+    "citation-generator",
+    "flashcard-maker"
+   ]
+  },
+  {
+   "id": "convert",
+   "name": "Converters",
+   "page": "converters",
+   "icon": "arrow-left-right",
+   "color": "#A6ECDD",
+   "about": "Units, money, time zones and numbers.",
+   "tools": [
+    "unit-converter",
+    "currency-converter",
+    "timezone-converter",
+    "number-to-words",
+    "roman-numeral-converter",
+    "binary-hex-converter",
+    "csv-to-json"
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": "YouTube tools",
+   "page": "youtube-tools",
+   "icon": "youtube",
+   "color": "#FFA9C0",
+   "about": "Thumbnails, timestamps and earnings.",
+   "tools": [
+    "youtube-thumbnail-downloader",
+    "youtube-money-calculator",
+    "youtube-watch-time-calculator",
+    "youtube-embed-generator",
+    "youtube-timestamp-generator",
+    "youtube-video-to-audio"
+   ]
+  },
+  {
+   "id": "calc",
+   "name": "Calculators",
+   "page": "calculators",
+   "icon": "calculator",
+   "color": "#DCE88F",
+   "about": "Percentages, dates and invoices.",
+   "tools": [
+    "percentage-calculator",
+    "date-calculator",
+    "invoice-generator"
+   ]
+  },
+  {
+   "id": "email",
+   "name": "Email tools",
+   "page": "email-tools",
+   "icon": "mail",
+   "color": "#F6BEEA",
+   "about": "Throwaway inboxes and ready-made emails.",
+   "tools": [
+    "temp-mail",
+    "email-generator"
+   ]
+  }
+ ],
+ "tools": {
+  "word-counter": {
+   "name": "Word Counter",
+   "about": "Count words, characters, sentences, and paragraphs instantly. Supports reading time estimate too.",
+   "icon": "letter-text",
+   "cat": "text"
+  },
+  "case-converter": {
+   "name": "Case Converter",
+   "about": "Convert text to UPPERCASE, lowercase, Title Case, Sentence case, or camelCase instantly.",
+   "icon": "case-sensitive",
+   "cat": "text"
+  },
+  "lorem-ipsum-generator": {
+   "name": "Lorem Ipsum Generator",
+   "about": "Generate placeholder Lorem Ipsum text for design mockups and prototypes. Choose paragraphs or words.",
+   "icon": "pilcrow",
+   "cat": "text"
+  },
+  "base64-encoder": {
+   "name": "Base64 Encoder / Decoder",
+   "about": "Encode any text or string to Base64 format, or decode Base64 back to plain text instantly.",
+   "icon": "binary",
+   "cat": "text"
+  },
+  "resume-builder": {
+   "name": "Resume / CV Builder",
+   "about": "Create a clean professional resume and save it as a PDF from your browser.",
+   "icon": "file-user",
+   "cat": "text"
+  },
+  "signature-generator": {
+   "name": "Signature Generator",
+   "about": "Draw or type a signature and download it as a transparent PNG.",
+   "icon": "signature",
+   "cat": "text"
+  },
+  "document-scanner": {
+   "name": "Document Scanner",
+   "about": "Scan paper documents with your camera, enhance them, and export PDF, image, TXT, DOC, or HTML files.",
+   "icon": "scan-text",
+   "cat": "text"
+  },
+  "pdf-merger": {
+   "name": "PDF Merger",
+   "about": "Combine multiple PDF files into one single document. Drag and drop to reorder pages before merging.",
+   "icon": "combine",
+   "cat": "pdf"
+  },
+  "pdf-splitter": {
+   "name": "PDF Splitter",
+   "about": "Split a PDF into individual pages or extract a custom page range into a new PDF document.",
+   "icon": "split",
+   "cat": "pdf"
+  },
+  "pdf-to-text": {
+   "name": "PDF to Text",
+   "about": "Extract all text content from any PDF file instantly. Copy or download the extracted text as a .txt file.",
+   "icon": "file-type",
+   "cat": "pdf"
+  },
+  "image-to-pdf": {
+   "name": "Image to PDF",
+   "about": "Convert JPG, PNG, or WebP images into a PDF document. Add multiple images — each becomes one page.",
+   "icon": "images",
+   "cat": "pdf"
+  },
+  "pdf-page-counter": {
+   "name": "PDF Page Counter",
+   "about": "Instantly count the number of pages in any PDF file. Also shows file size, title, and author metadata.",
+   "icon": "files",
+   "cat": "pdf"
+  },
+  "pdf-rotate": {
+   "name": "PDF Rotate",
+   "about": "Rotate all pages of a PDF by 90°, 180°, or 270°. Fix upside-down or sideways PDFs in one click.",
+   "icon": "rotate-cw",
+   "cat": "pdf"
+  },
+  "pdf-watermark": {
+   "name": "PDF Watermark",
+   "about": "Add a custom diagonal text watermark to every page of your PDF. Choose color, size, and opacity.",
+   "icon": "droplets",
+   "cat": "pdf"
+  },
+  "pdf-compressor": {
+   "name": "PDF Compressor",
+   "about": "Reduce your PDF file size by removing redundant metadata and re-optimizing document structure.",
+   "icon": "minimize-2",
+   "cat": "pdf"
+  },
+  "pdf-editor": {
+   "name": "PDF Editor",
+   "about": "Click any text in a PDF to edit it. Add new text anywhere on any page. Draw, type or upload a signature.",
+   "icon": "file-pen-line",
+   "cat": "pdf"
+  },
+  "docs-to-pdf": {
+   "name": "Docs to PDF",
+   "about": "Convert DOCX, TXT, Markdown, and HTML files to PDF instantly. Upload a file or paste content directly.",
+   "icon": "file-output",
+   "cat": "pdf"
+  },
+  "pdf-to-image": {
+   "name": "PDF to JPG / PNG",
+   "about": "Convert every PDF page into a high-resolution JPG or PNG image without uploading it.",
+   "icon": "file-image",
+   "cat": "pdf"
+  },
+  "pdf-protector-unlocker": {
+   "name": "PDF Protector / Unlocker",
+   "about": "Lock a PDF with AES-256 encryption, or remove a password you already know.",
+   "icon": "lock-keyhole",
+   "cat": "pdf"
+  },
+  "image-to-base64": {
+   "name": "Image to Base64",
+   "about": "Convert any image file to a Base64 encoded string for embedding in HTML, CSS, or sending via APIs.",
+   "icon": "file-code",
+   "cat": "image"
+  },
+  "image-resizer": {
+   "name": "Image Resizer",
+   "about": "Resize images by exact pixel dimensions or percentage. Maintains aspect ratio. Supports JPG, PNG, WebP.",
+   "icon": "scaling",
+   "cat": "image"
+  },
+  "image-compressor": {
+   "name": "Image Compressor",
+   "about": "Compress PNG, JPG & WebP images by up to 90% without visible quality loss. Batch compress multiple files.",
+   "icon": "shrink",
+   "cat": "image"
+  },
+  "image-cropper": {
+   "name": "Image Cropper",
+   "about": "Crop images to exact coordinates and dimensions, then export as PNG, JPG, or WebP.",
+   "icon": "crop",
+   "cat": "image"
+  },
+  "image-background-remover": {
+   "name": "Background Remover",
+   "about": "Remove a solid image background and export the result as a transparent PNG.",
+   "icon": "eraser",
+   "cat": "image"
+  },
+  "image-format-converter": {
+   "name": "Image Format Converter",
+   "about": "Convert images between JPG, PNG, and WebP formats locally in your browser.",
+   "icon": "image-down",
+   "cat": "image"
+  },
+  "exif-metadata-remover": {
+   "name": "EXIF Viewer & Remover",
+   "about": "Inspect hidden photo metadata and export a clean copy before sharing.",
+   "icon": "scan-eye",
+   "cat": "image"
+  },
+  "passport-photo-maker": {
+   "name": "Passport Photo Maker",
+   "about": "Create standard ID photos and arrange multiple copies on a printable sheet.",
+   "icon": "id-card",
+   "cat": "image"
+  },
+  "image-upscaler": {
+   "name": "Image Upscaler",
+   "about": "Enlarge images by 2×–4× or exact dimensions with progressive scaling, sharpening and enhancement presets.",
+   "icon": "image-upscale",
+   "cat": "image"
+  },
+  "watermark-remover": {
+   "name": "Watermark Remover",
+   "about": "Repair a selected watermark area on images you own or may edit.",
+   "icon": "wand-sparkles",
+   "cat": "image"
+  },
+  "thumbnail-cropper": {
+   "name": "Thumbnail Cropper",
+   "about": "Crop images to YouTube, social, square and vertical presets.",
+   "icon": "proportions",
+   "cat": "image"
+  },
+  "video-trimmer": {
+   "name": "Video Trimmer",
+   "about": "Cut a video to exact start and end times and export the selected section as WebM.",
+   "icon": "scissors",
+   "cat": "media"
+  },
+  "video-compressor": {
+   "name": "Video Compressor",
+   "about": "Reduce video dimensions and bitrate locally for smaller, easier-to-share files.",
+   "icon": "file-video",
+   "cat": "media"
+  },
+  "audio-trimmer": {
+   "name": "Audio Trimmer",
+   "about": "Cut recordings or music to precise start and end times and export a WAV file.",
+   "icon": "audio-lines",
+   "cat": "media"
+  },
+  "audio-metadata-editor": {
+   "name": "Audio Metadata Editor",
+   "about": "Edit MP3 title, artist, album, year, and genre tags without changing audio quality.",
+   "icon": "tags",
+   "cat": "media"
+  },
+  "bpm-detector": {
+   "name": "BPM Detector",
+   "about": "Analyze beat peaks and estimate a song’s tempo.",
+   "icon": "activity",
+   "cat": "media"
+  },
+  "volume-normalizer": {
+   "name": "Volume Normalizer",
+   "about": "Normalize audio to a consistent target peak.",
+   "icon": "volume-2",
+   "cat": "media"
+  },
+  "silence-remover": {
+   "name": "Silence Remover",
+   "about": "Remove long silent sections from recordings.",
+   "icon": "mic-off",
+   "cat": "media"
+  },
+  "subtitle-formatter": {
+   "name": "Subtitle Formatter",
+   "about": "Format, shift and convert SRT and WebVTT subtitles.",
+   "icon": "captions",
+   "cat": "media"
+  },
+  "video-bitrate-calculator": {
+   "name": "Video Bitrate Calculator",
+   "about": "Calculate bitrate for a target duration and file size.",
+   "icon": "gauge",
+   "cat": "media"
+  },
+  "safe-area-calculator": {
+   "name": "Safe Area Calculator",
+   "about": "Calculate title-safe and action-safe pixel guides.",
+   "icon": "smartphone",
+   "cat": "media"
+  },
+  "lut-organizer": {
+   "name": "LUT Organizer",
+   "about": "Inspect LUT metadata and export an inventory manifest.",
+   "icon": "palette",
+   "cat": "media"
+  },
+  "frame-rate-converter-guide": {
+   "name": "Frame-rate Converter Guide",
+   "about": "Calculate frame changes and conversion approaches.",
+   "icon": "film",
+   "cat": "media"
+  },
+  "url-shortener": {
+   "name": "URL Shortener",
+   "about": "Create short links with custom endings, optional expiry and downloadable QR codes.",
+   "icon": "link",
+   "cat": "dev"
+  },
+  "json-formatter": {
+   "name": "JSON Formatter",
+   "about": "Beautify, minify, and validate JSON data with syntax highlighting. Easily spot errors in your JSON.",
+   "icon": "braces",
+   "cat": "dev"
+  },
+  "password-generator": {
+   "name": "Password Generator",
+   "about": "Generate strong, secure, random passwords with custom length, symbols, numbers, and uppercase settings.",
+   "icon": "key-round",
+   "cat": "dev"
+  },
+  "color-picker": {
+   "name": "Color Picker",
+   "about": "Pick any color and instantly convert between HEX, RGB, HSL formats. Copy values with one click.",
+   "icon": "pipette",
+   "cat": "dev"
+  },
+  "qr-code-generator": {
+   "name": "QR Code Generator",
+   "about": "Generate QR codes for URLs, WiFi, email, phone, SMS, vCard contacts, and locations. Download as PNG or SVG.",
+   "icon": "qr-code",
+   "cat": "dev"
+  },
+  "file-encryptor": {
+   "name": "File Encryptor",
+   "about": "Encrypt and decrypt any file using password-based AES-256-GCM encryption.",
+   "icon": "file-lock-2",
+   "cat": "dev"
+  },
+  "zip-file-creator": {
+   "name": "ZIP File Creator",
+   "about": "Bundle multiple files into a standard ZIP archive entirely in your browser.",
+   "icon": "folder-archive",
+   "cat": "dev"
+  },
+  "barcode-generator-scanner": {
+   "name": "Barcode Generator & Scanner",
+   "about": "Create printable retail barcodes or scan a supported barcode from an image.",
+   "icon": "barcode",
+   "cat": "dev"
+  },
+  "utm-builder": {
+   "name": "UTM Builder",
+   "about": "Create correctly encoded campaign URLs for analytics.",
+   "icon": "megaphone",
+   "cat": "dev"
+  },
+  "jwt-decoder": {
+   "name": "JWT Decoder",
+   "about": "Inspect JWT headers, payload claims and expiry locally.",
+   "icon": "shield-check",
+   "cat": "dev"
+  },
+  "regex-tester": {
+   "name": "Regex Tester",
+   "about": "Evaluate JavaScript regex matches and capture groups.",
+   "icon": "regex",
+   "cat": "dev"
+  },
+  "api-tester": {
+   "name": "API Tester",
+   "about": "Send browser HTTP requests and inspect responses.",
+   "icon": "send",
+   "cat": "dev"
+  },
+  "uuid-generator": {
+   "name": "UUID Generator",
+   "about": "Generate secure UUID v4 identifiers in bulk.",
+   "icon": "fingerprint",
+   "cat": "dev"
+  },
+  "cron-builder": {
+   "name": "Cron Builder",
+   "about": "Build standard five-field cron schedules.",
+   "icon": "calendar-clock",
+   "cat": "dev"
+  },
+  "sql-formatter": {
+   "name": "SQL Formatter",
+   "about": "Format or minify SQL queries in the browser.",
+   "icon": "database",
+   "cat": "dev"
+  },
+  "markdown-preview": {
+   "name": "Markdown Preview",
+   "about": "Write Markdown with a safe live HTML preview.",
+   "icon": "hash",
+   "cat": "dev"
+  },
+  "lesson-planner": {
+   "name": "Lesson Planner",
+   "about": "Build timed lesson plans with objectives, materials, activities and assessment.",
+   "icon": "notebook-pen",
+   "cat": "edu"
+  },
+  "rubric-generator": {
+   "name": "Rubric Generator",
+   "about": "Create printable scoring rubrics with custom criteria and levels.",
+   "icon": "table-2",
+   "cat": "edu"
+  },
+  "quiz-randomizer": {
+   "name": "Quiz Randomizer",
+   "about": "Shuffle questions into multiple printable quiz versions.",
+   "icon": "shuffle",
+   "cat": "edu"
+  },
+  "attendance-analyzer": {
+   "name": "Attendance Analyzer",
+   "about": "Calculate attendance rates and identify at-risk students.",
+   "icon": "user-check",
+   "cat": "edu"
+  },
+  "grade-calculator": {
+   "name": "Grade Calculator",
+   "about": "Calculate weighted grades across assignments and exams.",
+   "icon": "chart-column",
+   "cat": "edu"
+  },
+  "certificate-generator": {
+   "name": "Certificate Generator",
+   "about": "Create personalized printable achievement certificates.",
+   "icon": "award",
+   "cat": "edu"
+  },
+  "seating-planner": {
+   "name": "Seating Planner",
+   "about": "Randomize student names into a printable classroom layout.",
+   "icon": "armchair",
+   "cat": "edu"
+  },
+  "citation-generator": {
+   "name": "Citation Generator",
+   "about": "Format website citations in APA, MLA and Chicago styles.",
+   "icon": "quote",
+   "cat": "edu"
+  },
+  "flashcard-maker": {
+   "name": "Flashcard Maker",
+   "about": "Create, flip, shuffle and export digital flashcards.",
+   "icon": "gallery-horizontal-end",
+   "cat": "edu"
+  },
+  "unit-converter": {
+   "name": "Unit Converter",
+   "about": "Convert length, weight, temperature, speed and volume. Supports 50+ units across 5 categories instantly.",
+   "icon": "ruler",
+   "cat": "convert"
+  },
+  "currency-converter": {
+   "name": "Currency Converter",
+   "about": "Convert between 170+ world currencies with live exchange rates updated daily. Perfect for travel and business.",
+   "icon": "banknote",
+   "cat": "convert"
+  },
+  "timezone-converter": {
+   "name": "Time Zone Converter",
+   "about": "Convert time between any two time zones worldwide. Essential for remote teams and international scheduling.",
+   "icon": "globe",
+   "cat": "convert"
+  },
+  "number-to-words": {
+   "name": "Number to Words",
+   "about": "Convert any number into written English words. Perfect for cheques, legal documents and financial writing.",
+   "icon": "spell-check",
+   "cat": "convert"
+  },
+  "roman-numeral-converter": {
+   "name": "Roman Numeral Converter",
+   "about": "Convert numbers to Roman numerals and back. Supports numbers from 1 to 3,999 instantly.",
+   "icon": "columns-3",
+   "cat": "convert"
+  },
+  "binary-hex-converter": {
+   "name": "Binary / Hex / Decimal",
+   "about": "Convert between binary, hexadecimal, decimal and octal number systems. Essential for developers and students.",
+   "icon": "cpu",
+   "cat": "convert"
+  },
+  "csv-to-json": {
+   "name": "CSV ↔ JSON Converter",
+   "about": "Convert CSV data to JSON and JSON back to CSV instantly. Upload a file or paste data directly.",
+   "icon": "table-properties",
+   "cat": "convert"
+  },
+  "youtube-thumbnail-downloader": {
+   "name": "YouTube Thumbnail Downloader",
+   "about": "Download any YouTube video thumbnail in all available resolutions — HD, SD, and more. Just paste the video URL.",
+   "icon": "download",
+   "cat": "youtube"
+  },
+  "youtube-money-calculator": {
+   "name": "YouTube Money Calculator",
+   "about": "Estimate how much a YouTube channel earns based on views, niche, and CPM rates. Includes monthly and yearly projections.",
+   "icon": "circle-dollar-sign",
+   "cat": "youtube"
+  },
+  "youtube-watch-time-calculator": {
+   "name": "YouTube Watch Time Calculator",
+   "about": "Calculate how many views you need to reach YouTube's 4,000 watch hour requirement for monetization.",
+   "icon": "timer",
+   "cat": "youtube"
+  },
+  "youtube-embed-generator": {
+   "name": "YouTube Embed Code Generator",
+   "about": "Generate fully customized YouTube embed code with controls for autoplay, loop, start time, size, and privacy mode.",
+   "icon": "square-play",
+   "cat": "youtube"
+  },
+  "youtube-timestamp-generator": {
+   "name": "YouTube Timestamp Generator",
+   "about": "Create YouTube chapter timestamps with titles. Add as many chapters as you need and copy the formatted list ready to paste into your description.",
+   "icon": "list-video",
+   "cat": "youtube"
+  },
+  "youtube-video-to-audio": {
+   "name": "YouTube Video to Audio Converter",
+   "about": "Convert a YouTube video you own from a local MP4 or WebM file into high-quality MP3 audio.",
+   "icon": "music",
+   "cat": "youtube"
+  },
+  "percentage-calculator": {
+   "name": "Percentage Calculator",
+   "about": "Quickly calculate percentages, percentage increases, decreases, and differences between two numbers.",
+   "icon": "percent",
+   "cat": "calc"
+  },
+  "date-calculator": {
+   "name": "Date Calculator Suite",
+   "about": "Calculate exact age, date differences, working days, and future deadlines.",
+   "icon": "calendar-days",
+   "cat": "calc"
+  },
+  "invoice-generator": {
+   "name": "Invoice Generator",
+   "about": "Create professional invoices with automatic totals and save them as PDF.",
+   "icon": "receipt-text",
+   "cat": "calc"
+  },
+  "temp-mail": {
+   "name": "Temporary Email",
+   "about": "Get an instant disposable email address. Receive emails in real-time. Protect your real inbox from spam and unwanted sign-ups.",
+   "icon": "inbox",
+   "cat": "email"
+  },
+  "email-generator": {
+   "name": "Professional Email Generator",
+   "about": "Generate perfectly worded professional emails for any situation. Fill in the blanks, choose a tone, and copy or download instantly.",
+   "icon": "mail-plus",
+   "cat": "email"
+  }
+ }
+}
